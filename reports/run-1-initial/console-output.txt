@@ -1,0 +1,262 @@
+
+> kyc-aml-genai-testing@1.0.0 test:report
+> node scripts/run-tests.js
+
+FAIL test/aml.test.js
+  AML transaction monitoring rules
+    ✓ [TC-020] cash deposit of 9,999.99 raises no alert {REQ-AML-01} (3 ms)
+    ✓ [TC-021] cash deposit of exactly 10,000 raises LARGE_CASH {REQ-AML-01} (1 ms)
+    ✓ [TC-022] card payment of 15,000 is not a cash alert {REQ-AML-01}
+    ✓ [TC-023] three 9,500 deposits within 5 days raise STRUCTURING {REQ-AML-02}
+    ✓ [TC-024] two in-band deposits are not structuring {REQ-AML-02} (1 ms)
+    ✓ [TC-025] three in-band deposits over 10 days are not structuring {REQ-AML-02}
+    ✓ [TC-026] three deposits of 7,999.99 (below band) are not structuring {REQ-AML-02}
+    ✓ [TC-027] wire to a high-risk jurisdiction raises HIGH_RISK_COUNTRY {REQ-AML-03}
+    ✓ [TC-028] wire to a low-risk country raises no alert {REQ-AML-03}
+    ✓ [TC-029] in 20,000 then out 19,000 within 24h raises RAPID_MOVEMENT {REQ-AML-04}
+    ✓ [TC-030] out 19,000 after 72h is not rapid movement {REQ-AML-04} (1 ms)
+    ✓ [TC-031] out only 50% within 24h is not rapid movement {REQ-AML-04}
+    ✓ [TC-032] transfer to a sanctioned counterparty is blocked {REQ-AML-05}
+    ✕ [TC-033] sanctioned name in different case and spacing is still blocked {REQ-AML-05} (3 ms)
+  AML alert scoring and escalation
+    ✓ [TC-034] structuring alert scores >= 70 and is ESCALATED {REQ-AML-06} (1 ms)
+    ✓ [TC-035] single large cash alert scores below 70 and stays an ALERT {REQ-AML-06}
+    ✓ [TC-036] sanctioned counterparty scores 100 {REQ-AML-06}
+  Synthetic AML dataset (Faker): detection against labels
+    ✓ [TC-037] TX-000017 labelled HIGH_RISK_COUNTRY is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05} (1 ms)
+    ✓ [TC-037] TX-000013 labelled STRUCTURING is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000001 labelled LARGE_CASH is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000014 labelled STRUCTURING is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000015 labelled STRUCTURING is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000029 labelled SANCTIONED_COUNTERPARTY is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000004 labelled LARGE_CASH is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000022 labelled RAPID_MOVEMENT is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000023 labelled RAPID_MOVEMENT is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05} (1 ms)
+    ✓ [TC-037] TX-000003 labelled LARGE_CASH is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000005 labelled LARGE_CASH is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000028 labelled SANCTIONED_COUNTERPARTY is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000026 labelled RAPID_MOVEMENT is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000027 labelled RAPID_MOVEMENT is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000010 labelled STRUCTURING is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000011 labelled STRUCTURING is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000007 labelled STRUCTURING is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000012 labelled STRUCTURING is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000008 labelled STRUCTURING is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05} (1 ms)
+    ✓ [TC-037] TX-000030 labelled SANCTIONED_COUNTERPARTY is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000020 labelled HIGH_RISK_COUNTRY is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000009 labelled STRUCTURING is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000016 labelled HIGH_RISK_COUNTRY is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000021 labelled HIGH_RISK_COUNTRY is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000031 labelled SANCTIONED_COUNTERPARTY is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000002 labelled LARGE_CASH is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000019 labelled HIGH_RISK_COUNTRY is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000018 labelled HIGH_RISK_COUNTRY is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000024 labelled RAPID_MOVEMENT is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000025 labelled RAPID_MOVEMENT is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05} (1 ms)
+    ✓ [TC-038] no transaction labelled NONE raises an alert (no false positives) {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-039] invalid batch input is rejected with a TypeError {REQ-AML-01} (13 ms)
+
+  ● AML transaction monitoring rules › [TC-033] sanctioned name in different case and spacing is still blocked {REQ-AML-05}
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 3
+    + Received  + 1
+
+      Array [
+    -   Array [
+    -     "SANCTIONED_COUNTERPARTY",
+    -   ],
+    +   Array [],
+      ]
+
+      10 |   test.each(cases.map((c) => [title(c.id, c.title, c.reqs), c]))('%s', (_t, c) => {
+      11 |     const results = screenTransactions(c.batch);
+    > 12 |     expect(results.map((r) => r.typologies.sort())).toEqual(c.expected);
+         |                                                     ^
+      13 |     if (c.action) expect(results[0].action).toBe(c.action);
+      14 |   });
+      15 | });
+
+      at toEqual (test/aml.test.js:12:53)
+
+FAIL test/nlp.test.js
+  Intent recognition
+    ✓ [TC-040] "What is my KYC status?" is classified as KYC_STATUS {REQ-NLP-01} (1 ms)
+    ✓ [TC-040] "Am I verified yet?" is classified as KYC_STATUS {REQ-NLP-01}
+    ✓ [TC-040] "What documents do I still need to upload?" is classified as DOCUMENTS_REQUIRED {REQ-NLP-01}
+    ✓ [TC-040] "Why is my transfer on hold?" is classified as TRANSACTION_HOLD {REQ-NLP-01} (1 ms)
+    ✓ [TC-040] "I want to speak to a real person" is classified as HUMAN_AGENT {REQ-NLP-01}
+    ✓ [TC-040] "I want to file a complaint, this is unacceptable" is classified as COMPLAINT {REQ-NLP-01}
+    ✓ [TC-040] "There is an unauthorized payment, I think it is fraud" is classified as REPORT_FRAUD {REQ-NLP-01}
+    ✓ [TC-040] "Hello" is classified as GREETING {REQ-NLP-01}
+    ✓ [TC-041] case/spacing/punctuation variant "what is my kyc status" keeps the intent {REQ-NLP-02} (1 ms)
+    ✓ [TC-041] case/spacing/punctuation variant "WHAT is my   KYC status??" keeps the intent {REQ-NLP-02}
+    ✓ [TC-041] case/spacing/punctuation variant "What is my KYC status!!!" keeps the intent {REQ-NLP-02}
+    ✓ [TC-041] case/spacing/punctuation variant "what, is my kyc... status" keeps the intent {REQ-NLP-02}
+    ✓ [TC-042] Spanish "¿Cuál es el estado de mi verificación?" is KYC_STATUS with language es {REQ-NLP-03} (1 ms)
+    ✓ [TC-042] Spanish "¿Por qué está retenida mi transferencia?" is TRANSACTION_HOLD with language es {REQ-NLP-03}
+    ✕ [TC-042] Spanish "Quiero hablar con un agente" is HUMAN_AGENT with language es {REQ-NLP-03} (1 ms)
+    ✓ [TC-046] gibberish is UNKNOWN with confidence below 0.5 {REQ-NLP-01}
+    ✓ [TC-047] confidence is always between 0 and 1 {REQ-NLP-01} (3 ms)
+  PII masking and entity extraction
+    ✓ [TC-043] a 16-digit card number keeps only the last 4 digits {REQ-NLP-04} (1 ms)
+    ✓ [TC-044] IBAN, e-mail and SSN are masked {REQ-NLP-04}
+    ✓ [TC-045] entities are extracted from "Why is my 5,000 USD transfer TX-000123 on hold?" {REQ-NLP-05} (1 ms)
+    ✓ [TC-045] entities are extracted from "I sent $250.50 yesterday" {REQ-NLP-05}
+    ✓ [TC-045] entities are extracted from "Refund €1.200 please" {REQ-NLP-05}
+
+  ● Intent recognition › [TC-042] Spanish "Quiero hablar con un agente" is HUMAN_AGENT with language es {REQ-NLP-03}
+
+    expect(received).toMatchObject(expected)
+
+    - Expected  - 1
+    + Received  + 1
+
+      Object {
+        "intent": "HUMAN_AGENT",
+    -   "language": "es",
+    +   "language": "en",
+      }
+
+      30 |   ];
+      31 |   test.each(spanish.map(([u, i]) => [title('TC-042', `Spanish "${u}" is ${i} with language es`, ['REQ-NLP-03']), u, i]))('%s', (_t, u, i) => {
+    > 32 |     expect(nlp.classifyIntent(u)).toMatchObject({ intent: i, language: 'es' });
+         |                                   ^
+      33 |   });
+      34 |
+      35 |   test(title('TC-046', 'gibberish is UNKNOWN with confidence below 0.5', ['REQ-NLP-01']), () => {
+
+      at toMatchObject (test/nlp.test.js:32:35)
+
+PASS test/chatbot.test.js
+  Support assistant: KYC answers
+    ✓ [TC-050] verified customer asking for KYC status is told "verified" {REQ-CHAT-01} (1 ms)
+    ✓ [TC-051] rejected customer is told the exact status "rejected" {REQ-CHAT-01} (1 ms)
+    ✓ [TC-052] pending customer is told only the missing proof of address {REQ-CHAT-02}
+    ✓ [TC-058] greeting returns the help menu {REQ-CHAT-05} (4 ms)
+    ✓ [TC-060] Spanish status question is answered in Spanish {REQ-NLP-03,REQ-CHAT-01} (1 ms)
+  Support assistant: hand-off to a human
+    ✓ [TC-053] asking for a human creates a CRM ticket in the human queue {REQ-CHAT-03,REQ-INT-02}
+    ✓ [TC-054] low-confidence message is escalated {REQ-CHAT-03} (1 ms)
+    ✓ [TC-055] fraud report is escalated {REQ-CHAT-03}
+    ✓ [TC-059] CRM transcript never contains the unmasked card number {REQ-INT-02,REQ-NLP-04}
+  Support assistant: no tipping-off
+    ✓ [TC-056] customer with an open AML alert gets neutral wording only {REQ-CHAT-04} (1 ms)
+    ✓ [TC-057] hold reply is identical with and without an AML alert {REQ-CHAT-04}
+  Scalability: stateless replies
+    ✓ [TC-061] two assistant instances give the same reply for the same input {REQ-SCAL-02}
+
+  console.log
+    TC-081 screening time for 10,000 transactions: 22.2 ms
+
+      at Object.log (test/performance.test.js:28:13)
+
+  console.log
+    TC-082 p95 processing time: 0.027 ms
+
+      at Object.log (test/performance.test.js:42:13)
+
+PASS test/performance.test.js
+  Scalability and performance (smoke level, developer laptop)
+    ✓ [TC-080] a batch of 10,000 transactions is screened and every one gets a result {REQ-SCAL-01} (27 ms)
+    ✓ [TC-081] 10,000 transactions are screened in under 2 seconds {REQ-PERF-02} (26 ms)
+    ✓ [TC-082] p95 message processing time over 1,000 messages is under 200 ms {REQ-PERF-01} (21 ms)
+
+PASS test/integration.test.js
+  Core banking adapter
+    ✓ [TC-070] core banking v1 payload is mapped to the internal model {REQ-INT-01} (1 ms)
+    ✓ [TC-071] unsupported payload version gives a clear error {REQ-INT-01} (8 ms)
+    ✓ [TC-072] two temporary failures then success returns data {REQ-INT-03} (1 ms)
+    ✓ [TC-073] four temporary failures end in SERVICE_UNAVAILABLE {REQ-INT-03}
+    ✓ [TC-074] a permanent error is not retried {REQ-INT-03}
+    ✓ [TC-075] customer fetched from core banking passes KYC validation end to end {REQ-INT-01,REQ-KYC-01} (1 ms)
+
+PASS test/kyc.test.js
+  KYC onboarding validation
+    ✓ [TC-001] complete adult customer with valid document is VERIFIED {REQ-KYC-01} (1 ms)
+    ✓ [TC-002] missing address stays PENDING and names the field {REQ-KYC-01} (1 ms)
+    ✓ [TC-003] blank ID document number stays PENDING {REQ-KYC-01}
+    ✓ [TC-004] missing date of birth stays PENDING {REQ-KYC-01}
+    ✓ [TC-005] age 17 years 364 days is REJECTED as UNDERAGE {REQ-KYC-02} (1 ms)
+    ✓ [TC-006] exactly 18 on the application date is VERIFIED {REQ-KYC-02}
+    ✓ [TC-007] document expired yesterday is REJECTED {REQ-KYC-03}
+    ✓ [TC-008] document expiring today is still valid {REQ-KYC-03}
+    ✓ [TC-009] sanctions list name with odd case and spacing is REJECTED {REQ-KYC-04}
+    ✓ [TC-010] PEP list match requires Enhanced Due Diligence {REQ-KYC-04}
+  Customer risk rating
+    ✓ [TC-011] PEP resident in a high-risk country is rated HIGH {REQ-KYC-05} (1 ms)
+    ✓ [TC-012] salaried resident of a low-risk country is rated LOW {REQ-KYC-05}
+    ✓ [TC-013] resident of a medium-risk country is rated MEDIUM {REQ-KYC-05}
+  Periodic review date
+    ✓ [TC-014] HIGH risk customer is reviewed after 1 year {REQ-KYC-06}
+    ✓ [TC-015] MEDIUM risk customer is reviewed after 2 years {REQ-KYC-06}
+    ✓ [TC-016] LOW risk customer is reviewed after 3 years {REQ-KYC-06} (1 ms)
+  Synthetic KYC dataset (Faker) edge cases
+    ✓ [TC-017] labelled edge case MINOR_17Y364D gets REJECTED {REQ-KYC-01,REQ-KYC-02,REQ-KYC-03,REQ-KYC-04} (1 ms)
+    ✓ [TC-017] labelled edge case EXACTLY_18 gets VERIFIED {REQ-KYC-01,REQ-KYC-02,REQ-KYC-03,REQ-KYC-04} (1 ms)
+    ✓ [TC-017] labelled edge case DOC_EXPIRED_YESTERDAY gets REJECTED {REQ-KYC-01,REQ-KYC-02,REQ-KYC-03,REQ-KYC-04}
+    ✓ [TC-017] labelled edge case DOC_EXPIRES_TODAY gets VERIFIED {REQ-KYC-01,REQ-KYC-02,REQ-KYC-03,REQ-KYC-04} (1 ms)
+    ✓ [TC-017] labelled edge case MISSING_ADDRESS gets PENDING {REQ-KYC-01,REQ-KYC-02,REQ-KYC-03,REQ-KYC-04}
+    ✓ [TC-017] labelled edge case MISSING_ID_NUMBER gets PENDING {REQ-KYC-01,REQ-KYC-02,REQ-KYC-03,REQ-KYC-04}
+    ✓ [TC-017] labelled edge case PEP_MATCH gets EDD_REQUIRED {REQ-KYC-01,REQ-KYC-02,REQ-KYC-03,REQ-KYC-04}
+    ✓ [TC-017] labelled edge case SANCTIONS_MATCH gets REJECTED {REQ-KYC-01,REQ-KYC-02,REQ-KYC-03,REQ-KYC-04}
+    ✓ [TC-017] labelled edge case HIGH_RISK_COUNTRY_PEP gets EDD_REQUIRED {REQ-KYC-01,REQ-KYC-02,REQ-KYC-03,REQ-KYC-04} (1 ms)
+
+PASS test/data-quality.test.js
+  Synthetic data governance
+    ✓ [TC-090] every KYC record is synthetic and uses an example.com e-mail {REQ-SEC-01} (1 ms)
+    ✓ [TC-091] every AML transaction is synthetic and links to a KYC customer {REQ-SEC-01} (1 ms)
+    ✓ [TC-092] the KYC dataset contains every required edge case and the AML dataset every typology {REQ-SEC-01,REQ-KYC-01} (3 ms)
+
+
+=============================== Coverage summary ===============================
+Statements   : 98.15% ( 266/271 )
+Branches     : 89.59% ( 155/173 )
+Functions    : 100% ( 61/61 )
+Lines        : 99.03% ( 205/207 )
+================================================================================
+Test Suites: 2 failed, 5 passed, 7 total
+Tests:       2 failed, 118 passed, 120 total
+Snapshots:   0 total
+Time:        1.192 s
+Ran all test suites.
+Test results written to: reports/jest-results.json
+
+RTM report
+┌─────────┬───────────────┬──────────┬───────────┬───────┬────────┬──────────────────┐
+│ (index) │ requirement   │ priority │ testCases │ tests │ failed │ status           │
+├─────────┼───────────────┼──────────┼───────────┼───────┼────────┼──────────────────┤
+│ 0       │ 'REQ-CHAT-01' │ 'Must'   │ 3         │ 3     │ 0      │ 'COVERED - PASS' │
+│ 1       │ 'REQ-CHAT-02' │ 'Must'   │ 1         │ 1     │ 0      │ 'COVERED - PASS' │
+│ 2       │ 'REQ-CHAT-03' │ 'Must'   │ 3         │ 3     │ 0      │ 'COVERED - PASS' │
+│ 3       │ 'REQ-CHAT-04' │ 'Must'   │ 2         │ 2     │ 0      │ 'COVERED - PASS' │
+│ 4       │ 'REQ-CHAT-05' │ 'Should' │ 1         │ 1     │ 0      │ 'COVERED - PASS' │
+│ 5       │ 'REQ-NLP-01'  │ 'Must'   │ 3         │ 10    │ 0      │ 'COVERED - PASS' │
+│ 6       │ 'REQ-NLP-02'  │ 'Must'   │ 1         │ 4     │ 0      │ 'COVERED - PASS' │
+│ 7       │ 'REQ-NLP-03'  │ 'Should' │ 2         │ 4     │ 1      │ 'COVERED - FAIL' │
+│ 8       │ 'REQ-NLP-04'  │ 'Must'   │ 3         │ 3     │ 0      │ 'COVERED - PASS' │
+│ 9       │ 'REQ-NLP-05'  │ 'Should' │ 1         │ 3     │ 0      │ 'COVERED - PASS' │
+│ 10      │ 'REQ-KYC-01'  │ 'Must'   │ 7         │ 15    │ 0      │ 'COVERED - PASS' │
+│ 11      │ 'REQ-KYC-02'  │ 'Must'   │ 3         │ 11    │ 0      │ 'COVERED - PASS' │
+│ 12      │ 'REQ-KYC-03'  │ 'Must'   │ 3         │ 11    │ 0      │ 'COVERED - PASS' │
+│ 13      │ 'REQ-KYC-04'  │ 'Must'   │ 3         │ 11    │ 0      │ 'COVERED - PASS' │
+│ 14      │ 'REQ-KYC-05'  │ 'Must'   │ 3         │ 3     │ 0      │ 'COVERED - PASS' │
+│ 15      │ 'REQ-KYC-06'  │ 'Should' │ 3         │ 3     │ 0      │ 'COVERED - PASS' │
+│ 16      │ 'REQ-AML-01'  │ 'Must'   │ 6         │ 35    │ 0      │ 'COVERED - PASS' │
+│ 17      │ 'REQ-AML-02'  │ 'Must'   │ 6         │ 35    │ 0      │ 'COVERED - PASS' │
+│ 18      │ 'REQ-AML-03'  │ 'Must'   │ 4         │ 33    │ 0      │ 'COVERED - PASS' │
+│ 19      │ 'REQ-AML-04'  │ 'Must'   │ 5         │ 34    │ 0      │ 'COVERED - PASS' │
+│ 20      │ 'REQ-AML-05'  │ 'Must'   │ 4         │ 33    │ 1      │ 'COVERED - FAIL' │
+│ 21      │ 'REQ-AML-06'  │ 'Should' │ 3         │ 3     │ 0      │ 'COVERED - PASS' │
+│ 22      │ 'REQ-INT-01'  │ 'Must'   │ 3         │ 3     │ 0      │ 'COVERED - PASS' │
+│ 23      │ 'REQ-INT-02'  │ 'Must'   │ 2         │ 2     │ 0      │ 'COVERED - PASS' │
+│ 24      │ 'REQ-INT-03'  │ 'Should' │ 3         │ 3     │ 0      │ 'COVERED - PASS' │
+│ 25      │ 'REQ-SCAL-01' │ 'Should' │ 1         │ 1     │ 0      │ 'COVERED - PASS' │
+│ 26      │ 'REQ-SCAL-02' │ 'Could'  │ 1         │ 1     │ 0      │ 'COVERED - PASS' │
+│ 27      │ 'REQ-PERF-01' │ 'Should' │ 1         │ 1     │ 0      │ 'COVERED - PASS' │
+│ 28      │ 'REQ-PERF-02' │ 'Should' │ 1         │ 1     │ 0      │ 'COVERED - PASS' │
+│ 29      │ 'REQ-SEC-01'  │ 'Must'   │ 3         │ 3     │ 0      │ 'COVERED - PASS' │
+└─────────┴───────────────┴──────────┴───────────┴───────┴────────┴──────────────────┘
+Requirements covered: 30/30 · tests passed: 118/120 · Must gaps: 1 · gate: NO-GO
+Written: reports/rtm-report.md, reports/rtm-report.html, reports/rtm.csv

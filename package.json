@@ -8,7 +8,7 @@
     "data:aml": "node scripts/generate-aml-data.js",
     "data": "npm run data:kyc && npm run data:aml",
     "test": "jest",
-    "test:report": "jest --json --outputFile=reports/jest-results.json --coverage; node scripts/generate-rtm-report.js",
+    "test:report": "node scripts/run-tests.js",
     "rtm": "node scripts/generate-rtm-report.js",
     "start": "npm run data && npm run test:report"
   },
