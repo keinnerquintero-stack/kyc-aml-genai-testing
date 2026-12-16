@@ -5,25 +5,25 @@
 PASS test/aml.test.js
   AML transaction monitoring rules
     ✓ [TC-020] cash deposit of 9,999.99 raises no alert {REQ-AML-01} (2 ms)
-    ✓ [TC-021] cash deposit of exactly 10,000 raises LARGE_CASH {REQ-AML-01}
-    ✓ [TC-022] card payment of 15,000 is not a cash alert {REQ-AML-01} (1 ms)
+    ✓ [TC-021] cash deposit of exactly 10,000 raises LARGE_CASH {REQ-AML-01} (1 ms)
+    ✓ [TC-022] card payment of 15,000 is not a cash alert {REQ-AML-01}
     ✓ [TC-023] three 9,500 deposits within 5 days raise STRUCTURING {REQ-AML-02}
     ✓ [TC-024] two in-band deposits are not structuring {REQ-AML-02}
-    ✓ [TC-025] three in-band deposits over 10 days are not structuring {REQ-AML-02} (1 ms)
+    ✓ [TC-025] three in-band deposits over 10 days are not structuring {REQ-AML-02}
     ✓ [TC-026] three deposits of 7,999.99 (below band) are not structuring {REQ-AML-02}
     ✓ [TC-027] wire to a high-risk jurisdiction raises HIGH_RISK_COUNTRY {REQ-AML-03}
-    ✓ [TC-028] wire to a low-risk country raises no alert {REQ-AML-03} (1 ms)
+    ✓ [TC-028] wire to a low-risk country raises no alert {REQ-AML-03}
     ✓ [TC-029] in 20,000 then out 19,000 within 24h raises RAPID_MOVEMENT {REQ-AML-04}
     ✓ [TC-030] out 19,000 after 72h is not rapid movement {REQ-AML-04}
     ✓ [TC-031] out only 50% within 24h is not rapid movement {REQ-AML-04}
-    ✓ [TC-032] transfer to a sanctioned counterparty is blocked {REQ-AML-05} (1 ms)
-    ✓ [TC-033] sanctioned name in different case and spacing is still blocked {REQ-AML-05}
+    ✓ [TC-032] transfer to a sanctioned counterparty is blocked {REQ-AML-05}
+    ✓ [TC-033] sanctioned name in different case and spacing is still blocked {REQ-AML-05} (1 ms)
   AML alert scoring and escalation
     ✓ [TC-034] structuring alert scores >= 70 and is ESCALATED {REQ-AML-06}
-    ✓ [TC-035] single large cash alert scores below 70 and stays an ALERT {REQ-AML-06}
-    ✓ [TC-036] sanctioned counterparty scores 100 {REQ-AML-06} (1 ms)
+    ✓ [TC-035] single large cash alert scores below 70 and stays an ALERT {REQ-AML-06} (1 ms)
+    ✓ [TC-036] sanctioned counterparty scores 100 {REQ-AML-06}
   Synthetic AML dataset (Faker): detection against labels
-    ✓ [TC-037] TX-000017 labelled HIGH_RISK_COUNTRY is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000017 labelled HIGH_RISK_COUNTRY is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05} (1 ms)
     ✓ [TC-037] TX-000013 labelled STRUCTURING is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
     ✓ [TC-037] TX-000001 labelled LARGE_CASH is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
     ✓ [TC-037] TX-000014 labelled STRUCTURING is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
@@ -35,11 +35,11 @@ PASS test/aml.test.js
     ✓ [TC-037] TX-000003 labelled LARGE_CASH is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
     ✓ [TC-037] TX-000005 labelled LARGE_CASH is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
     ✓ [TC-037] TX-000028 labelled SANCTIONED_COUNTERPARTY is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
-    ✓ [TC-037] TX-000026 labelled RAPID_MOVEMENT is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000026 labelled RAPID_MOVEMENT is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05} (1 ms)
     ✓ [TC-037] TX-000027 labelled RAPID_MOVEMENT is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
     ✓ [TC-037] TX-000010 labelled STRUCTURING is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
-    ✓ [TC-037] TX-000011 labelled STRUCTURING is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05} (1 ms)
-    ✓ [TC-037] TX-000007 labelled STRUCTURING is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000011 labelled STRUCTURING is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000007 labelled STRUCTURING is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05} (1 ms)
     ✓ [TC-037] TX-000012 labelled STRUCTURING is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
     ✓ [TC-037] TX-000008 labelled STRUCTURING is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
     ✓ [TC-037] TX-000030 labelled SANCTIONED_COUNTERPARTY is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
@@ -47,18 +47,34 @@ PASS test/aml.test.js
     ✓ [TC-037] TX-000009 labelled STRUCTURING is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
     ✓ [TC-037] TX-000016 labelled HIGH_RISK_COUNTRY is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
     ✓ [TC-037] TX-000021 labelled HIGH_RISK_COUNTRY is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
-    ✓ [TC-037] TX-000031 labelled SANCTIONED_COUNTERPARTY is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05} (1 ms)
+    ✓ [TC-037] TX-000031 labelled SANCTIONED_COUNTERPARTY is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
     ✓ [TC-037] TX-000002 labelled LARGE_CASH is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
     ✓ [TC-037] TX-000019 labelled HIGH_RISK_COUNTRY is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
     ✓ [TC-037] TX-000018 labelled HIGH_RISK_COUNTRY is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
-    ✓ [TC-037] TX-000024 labelled RAPID_MOVEMENT is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
+    ✓ [TC-037] TX-000024 labelled RAPID_MOVEMENT is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05} (1 ms)
     ✓ [TC-037] TX-000025 labelled RAPID_MOVEMENT is detected {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
     ✓ [TC-038] no transaction labelled NONE raises an alert (no false positives) {REQ-AML-01,REQ-AML-02,REQ-AML-03,REQ-AML-04,REQ-AML-05}
-    ✓ [TC-039] invalid batch input is rejected with a TypeError {REQ-AML-01} (19 ms)
+    ✓ [TC-039] invalid batch input is rejected with a TypeError {REQ-AML-01} (16 ms)
+
+  console.log
+    TC-081 screening time for 10,000 transactions: 27.5 ms
+
+      at Object.log (test/performance.test.js:28:13)
+
+  console.log
+    TC-082 p95 processing time: 0.041 ms
+
+      at Object.log (test/performance.test.js:42:13)
+
+PASS test/performance.test.js
+  Scalability and performance (smoke level, developer laptop)
+    ✓ [TC-080] a batch of 10,000 transactions is screened and every one gets a result {REQ-SCAL-01} (42 ms)
+    ✓ [TC-081] 10,000 transactions are screened in under 2 seconds {REQ-PERF-02} (40 ms)
+    ✓ [TC-082] p95 message processing time over 1,000 messages is under 200 ms {REQ-PERF-01} (27 ms)
 
 PASS test/nlp.test.js
   Intent recognition
-    ✓ [TC-040] "What is my KYC status?" is classified as KYC_STATUS {REQ-NLP-01} (1 ms)
+    ✓ [TC-040] "What is my KYC status?" is classified as KYC_STATUS {REQ-NLP-01}
     ✓ [TC-040] "Am I verified yet?" is classified as KYC_STATUS {REQ-NLP-01}
     ✓ [TC-040] "What documents do I still need to upload?" is classified as DOCUMENTS_REQUIRED {REQ-NLP-01}
     ✓ [TC-040] "Why is my transfer on hold?" is classified as TRANSACTION_HOLD {REQ-NLP-01}
@@ -72,68 +88,46 @@ PASS test/nlp.test.js
     ✓ [TC-041] case/spacing/punctuation variant "what, is my kyc... status" keeps the intent {REQ-NLP-02} (1 ms)
     ✓ [TC-042] Spanish "¿Cuál es el estado de mi verificación?" is KYC_STATUS with language es {REQ-NLP-03}
     ✓ [TC-042] Spanish "¿Por qué está retenida mi transferencia?" is TRANSACTION_HOLD with language es {REQ-NLP-03}
-    ✓ [TC-042] Spanish "Quiero hablar con un agente" is HUMAN_AGENT with language es {REQ-NLP-03} (1 ms)
+    ✓ [TC-042] Spanish "Quiero hablar con un agente" is HUMAN_AGENT with language es {REQ-NLP-03}
     ✓ [TC-046] gibberish is UNKNOWN with confidence below 0.5 {REQ-NLP-01}
     ✓ [TC-047] confidence is always between 0 and 1 {REQ-NLP-01} (1 ms)
   PII masking and entity extraction
-    ✓ [TC-043] a 16-digit card number keeps only the last 4 digits {REQ-NLP-04} (1 ms)
-    ✓ [TC-044] IBAN, e-mail and SSN are masked {REQ-NLP-04} (4 ms)
+    ✓ [TC-043] a 16-digit card number keeps only the last 4 digits {REQ-NLP-04}
+    ✓ [TC-044] IBAN, e-mail and SSN are masked {REQ-NLP-04}
     ✓ [TC-045] entities are extracted from "Why is my 5,000 USD transfer TX-000123 on hold?" {REQ-NLP-05} (1 ms)
     ✓ [TC-045] entities are extracted from "I sent $250.50 yesterday" {REQ-NLP-05}
     ✓ [TC-045] entities are extracted from "Refund €1.200 please" {REQ-NLP-05}
 
-  console.log
-    TC-081 screening time for 10,000 transactions: 21.3 ms
-
-      at Object.log (test/performance.test.js:28:13)
-
-  console.log
-    TC-082 p95 processing time: 0.037 ms
-
-      at Object.log (test/performance.test.js:42:13)
-
-PASS test/performance.test.js
-  Scalability and performance (smoke level, developer laptop)
-    ✓ [TC-080] a batch of 10,000 transactions is screened and every one gets a result {REQ-SCAL-01} (33 ms)
-    ✓ [TC-081] 10,000 transactions are screened in under 2 seconds {REQ-PERF-02} (32 ms)
-    ✓ [TC-082] p95 message processing time over 1,000 messages is under 200 ms {REQ-PERF-01} (26 ms)
-
-PASS test/chatbot.test.js
-  Support assistant: KYC answers
-    ✓ [TC-050] verified customer asking for KYC status is told "verified" {REQ-CHAT-01} (1 ms)
-    ✓ [TC-051] rejected customer is told the exact status "rejected" {REQ-CHAT-01}
-    ✓ [TC-052] pending customer is told only the missing proof of address {REQ-CHAT-02} (1 ms)
-    ✓ [TC-058] greeting returns the help menu {REQ-CHAT-05}
-    ✓ [TC-060] Spanish status question is answered in Spanish {REQ-NLP-03,REQ-CHAT-01} (1 ms)
-  Support assistant: hand-off to a human
-    ✓ [TC-053] asking for a human creates a CRM ticket in the human queue {REQ-CHAT-03,REQ-INT-02}
-    ✓ [TC-054] low-confidence message is escalated {REQ-CHAT-03} (1 ms)
-    ✓ [TC-055] fraud report is escalated {REQ-CHAT-03}
-    ✓ [TC-059] CRM transcript never contains the unmasked card number {REQ-INT-02,REQ-NLP-04} (1 ms)
-  Support assistant: no tipping-off
-    ✓ [TC-056] customer with an open AML alert gets neutral wording only {REQ-CHAT-04}
-    ✓ [TC-057] hold reply is identical with and without an AML alert {REQ-CHAT-04} (1 ms)
-  Scalability: stateless replies
-    ✓ [TC-061] two assistant instances give the same reply for the same input {REQ-SCAL-02} (1 ms)
-
 PASS test/integration.test.js
   Core banking adapter
-    ✓ [TC-070] core banking v1 payload is mapped to the internal model {REQ-INT-01}
-    ✓ [TC-071] unsupported payload version gives a clear error {REQ-INT-01} (6 ms)
+    ✓ [TC-070] core banking v1 payload is mapped to the internal model {REQ-INT-01} (1 ms)
+    ✓ [TC-071] unsupported payload version gives a clear error {REQ-INT-01} (7 ms)
     ✓ [TC-072] two temporary failures then success returns data {REQ-INT-03} (1 ms)
     ✓ [TC-073] four temporary failures end in SERVICE_UNAVAILABLE {REQ-INT-03}
     ✓ [TC-074] a permanent error is not retried {REQ-INT-03} (1 ms)
     ✓ [TC-075] customer fetched from core banking passes KYC validation end to end {REQ-INT-01,REQ-KYC-01} (1 ms)
 
-PASS test/data-quality.test.js
-  Synthetic data governance
-    ✓ [TC-090] every KYC record is synthetic and uses an example.com e-mail {REQ-SEC-01} (1 ms)
-    ✓ [TC-091] every AML transaction is synthetic and links to a KYC customer {REQ-SEC-01}
-    ✓ [TC-092] the KYC dataset contains every required edge case and the AML dataset every typology {REQ-SEC-01,REQ-KYC-01} (1 ms)
+PASS test/chatbot.test.js
+  Support assistant: KYC answers
+    ✓ [TC-050] verified customer asking for KYC status is told "verified" {REQ-CHAT-01} (1 ms)
+    ✓ [TC-051] rejected customer is told the exact status "rejected" {REQ-CHAT-01}
+    ✓ [TC-052] pending customer is told only the missing proof of address {REQ-CHAT-02}
+    ✓ [TC-058] greeting returns the help menu {REQ-CHAT-05} (3 ms)
+    ✓ [TC-060] Spanish status question is answered in Spanish {REQ-NLP-03,REQ-CHAT-01} (1 ms)
+  Support assistant: hand-off to a human
+    ✓ [TC-053] asking for a human creates a CRM ticket in the human queue {REQ-CHAT-03,REQ-INT-02}
+    ✓ [TC-054] low-confidence message is escalated {REQ-CHAT-03} (1 ms)
+    ✓ [TC-055] fraud report is escalated {REQ-CHAT-03}
+    ✓ [TC-059] CRM transcript never contains the unmasked card number {REQ-INT-02,REQ-NLP-04}
+  Support assistant: no tipping-off
+    ✓ [TC-056] customer with an open AML alert gets neutral wording only {REQ-CHAT-04} (1 ms)
+    ✓ [TC-057] hold reply is identical with and without an AML alert {REQ-CHAT-04}
+  Scalability: stateless replies
+    ✓ [TC-061] two assistant instances give the same reply for the same input {REQ-SCAL-02}
 
 PASS test/kyc.test.js
   KYC onboarding validation
-    ✓ [TC-001] complete adult customer with valid document is VERIFIED {REQ-KYC-01}
+    ✓ [TC-001] complete adult customer with valid document is VERIFIED {REQ-KYC-01} (1 ms)
     ✓ [TC-002] missing address stays PENDING and names the field {REQ-KYC-01}
     ✓ [TC-003] blank ID document number stays PENDING {REQ-KYC-01} (1 ms)
     ✓ [TC-004] missing date of birth stays PENDING {REQ-KYC-01}
@@ -162,6 +156,12 @@ PASS test/kyc.test.js
     ✓ [TC-017] labelled edge case SANCTIONS_MATCH gets REJECTED {REQ-KYC-01,REQ-KYC-02,REQ-KYC-03,REQ-KYC-04}
     ✓ [TC-017] labelled edge case HIGH_RISK_COUNTRY_PEP gets EDD_REQUIRED {REQ-KYC-01,REQ-KYC-02,REQ-KYC-03,REQ-KYC-04}
 
+PASS test/data-quality.test.js
+  Synthetic data governance
+    ✓ [TC-090] every KYC record is synthetic and uses an example.com e-mail {REQ-SEC-01} (4 ms)
+    ✓ [TC-091] every AML transaction is synthetic and links to a KYC customer {REQ-SEC-01}
+    ✓ [TC-092] the KYC dataset contains every required edge case and the AML dataset every typology {REQ-SEC-01,REQ-KYC-01} (1 ms)
+
 
 =============================== Coverage summary ===============================
 Statements   : 98.19% ( 272/277 )
@@ -172,7 +172,7 @@ Lines        : 99.05% ( 210/212 )
 Test Suites: 7 passed, 7 total
 Tests:       120 passed, 120 total
 Snapshots:   0 total
-Time:        0.983 s, estimated 1 s
+Time:        0.976 s, estimated 1 s
 Ran all test suites.
 Test results written to: reports/jest-results.json
 
