@@ -20,4 +20,4 @@
 
 > Using reports/rtm-report.md and the Jest summary, draft a test closure report: planned vs executed, pass rate, coverage per category, defects, residual risks and a go/no-go recommendation. Do not invent metrics or sign-off.
 
-**Audit note:** the first AI draft of the AML tests asserted the engine's output against itself (the Oracle problem from class). Rewritten so the oracle is the `expectedTypology` label written by the data generator and the thresholds in requirements.json.
+**Audit note (Oracle problem from class):** AML tests must not assert the engine's output against itself. The oracle is the `expectedTypology` label written by the data generator and the thresholds in requirements.json.
