@@ -1,6 +1,6 @@
 # 02. Agile plan: epics, user stories, estimation, sprints and team change
 
-This document covers the rubric criteria of the project brief: requirements to epics and user stories, story point estimation and prioritisation, sprint planning, sprint execution and progress monitoring, conflict resolution when team members leave, and the sprint plan review and adjustment.
+This section covers the rubric criteria of the project brief: requirements to epics and user stories, story point estimation and prioritisation, sprint planning, sprint execution and progress monitoring, conflict resolution when team members leave, and the sprint plan review and adjustment.
 
 > **Planning simulation.** The team, calendar and sprint events below are a realistic simulation for the TechSpark Solutions scenario. All planning data is in `docs/agile/backlog.json`, and the charts are drawn from it by `scripts/generate-sprint-charts.js`. The test work itself (requirements, data, Jest tests, RTM report, defects) is real and lives in this repository. GenAI prompts used: `prompts/02-agile-planning-prompts.md`.
 
