@@ -1,0 +1,46 @@
+{
+  "name": "kyc-aml-genai-testing",
+  "version": "1.0.0",
+  "description": "GenAI-assisted test framework for a KYC and AML banking support platform: requirements, Agile plan, Faker synthetic data, Jest test cases and an automated RTM report.",
+  "main": "src/index.js",
+  "scripts": {
+    "data:kyc": "node scripts/generate-kyc-data.js",
+    "data:aml": "node scripts/generate-aml-data.js",
+    "data": "npm run data:kyc && npm run data:aml",
+    "test": "jest",
+    "test:report": "jest --json --outputFile=reports/jest-results.json --coverage; node scripts/generate-rtm-report.js",
+    "rtm": "node scripts/generate-rtm-report.js",
+    "start": "npm run data && npm run test:report"
+  },
+  "keywords": [
+    "kyc",
+    "aml",
+    "jest",
+    "faker",
+    "rtm",
+    "genai",
+    "software-testing",
+    "simplilearn"
+  ],
+  "author": "Keinner Quintero",
+  "license": "MIT",
+  "devDependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "jest": "^29.7.0"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverageFrom": [
+      "src/**/*.js"
+    ],
+    "coverageReporters": [
+      "text-summary",
+      "json-summary",
+      "lcov"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+node_modules/
+.env
+*.pdf
+coverage/
+.DS_Store
