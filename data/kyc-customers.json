@@ -1,0 +1,5812 @@
+{
+  "seed": 2026,
+  "referenceDate": "2026-12-01",
+  "generatedBy": "scripts/generate-kyc-data.js",
+  "count": 200,
+  "customers": [
+    {
+      "customerId": "CUST-00010",
+      "fullName": "Mercedes Schoen",
+      "dateOfBirth": "1993-05-21",
+      "nationality": "DE",
+      "countryOfResidence": "DE",
+      "email": "mercedes_schoen95@example.com",
+      "phone": "+14987779042",
+      "address": {
+        "street": "6881 Harold Vista",
+        "city": "South Shannyfurt",
+        "postalCode": "59207-5576",
+        "country": "DE"
+      },
+      "occupation": "Student",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 1720,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "HCKQTOUFX",
+        "issueDate": "2026-05-31",
+        "expiryDate": "2036-05-31"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00011",
+      "fullName": "Kianna Zulauf",
+      "dateOfBirth": "1979-06-05",
+      "nationality": "CA",
+      "countryOfResidence": "CA",
+      "email": "kianna_zulauf@example.com",
+      "phone": "+18926609680",
+      "address": {
+        "street": "6951 Cole Port",
+        "city": "Hesselbury",
+        "postalCode": "32434",
+        "country": "CA"
+      },
+      "occupation": "Graphic Designer",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 11537,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "9ULOG9D3U",
+        "issueDate": "2018-11-19",
+        "expiryDate": "2028-11-19"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00012",
+      "fullName": "Laurie Schuster",
+      "dateOfBirth": "1969-10-20",
+      "nationality": "DE",
+      "countryOfResidence": "DE",
+      "email": "laurie_schuster83@example.com",
+      "phone": "+15113006671",
+      "address": {
+        "street": "269 Main Street",
+        "city": "Lake Jody",
+        "postalCode": "85811-0435",
+        "country": "DE"
+      },
+      "occupation": "Accountant",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 2816,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "C7TGQEREM",
+        "issueDate": "2025-10-08",
+        "expiryDate": "2035-10-08"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00013",
+      "fullName": "Jayme Tromp",
+      "dateOfBirth": "2000-12-24",
+      "nationality": "ES",
+      "countryOfResidence": "ES",
+      "email": "jayme.tromp@example.com",
+      "phone": "+19927119016",
+      "address": {
+        "street": "86546 Lang Valley",
+        "city": "South Eudora",
+        "postalCode": "34242",
+        "country": "ES"
+      },
+      "occupation": "Student",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 9911,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "4O264694R",
+        "issueDate": "2026-02-24",
+        "expiryDate": "2036-02-24"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00014",
+      "fullName": "Augustus Kub-Hilpert",
+      "dateOfBirth": "2000-01-18",
+      "nationality": "ES",
+      "countryOfResidence": "ES",
+      "email": "augustus_kub-hilpert13@example.com",
+      "phone": "+16442548674",
+      "address": {
+        "street": "4887 Ena Orchard",
+        "city": "Ornfurt",
+        "postalCode": "56038-8934",
+        "country": "ES"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 13638,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "72DZ1XVBY",
+        "issueDate": "2020-11-25",
+        "expiryDate": "2030-11-25"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00015",
+      "fullName": "Keyshawn Leuschke",
+      "dateOfBirth": "1993-07-05",
+      "nationality": "CO",
+      "countryOfResidence": "CO",
+      "email": "keyshawn_leuschke34@example.com",
+      "phone": "+17238735476",
+      "address": {
+        "street": "8280 Blanca Corners",
+        "city": "South Nolacester",
+        "postalCode": "55765-6637",
+        "country": "CO"
+      },
+      "occupation": "Retail Manager",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 7302,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "XPNQQ9BQ1",
+        "issueDate": "2026-02-05",
+        "expiryDate": "2036-02-05"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00016",
+      "fullName": "David Mertz",
+      "dateOfBirth": "1970-05-01",
+      "nationality": "PA",
+      "countryOfResidence": "PA",
+      "email": "david_mertz52@example.com",
+      "phone": "+15703558295",
+      "address": {
+        "street": "1068 Nitzsche Locks",
+        "city": "Fort Amparo",
+        "postalCode": "49842",
+        "country": "PA"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 1302,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "1Q2QOBOHY",
+        "issueDate": "2018-11-10",
+        "expiryDate": "2028-11-10"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00017",
+      "fullName": "Carol Kautzer",
+      "dateOfBirth": "1984-01-16",
+      "nationality": "GB",
+      "countryOfResidence": "GB",
+      "email": "carol_kautzer68@example.com",
+      "phone": "+15269320288",
+      "address": {
+        "street": "47796 Langworth Manor",
+        "city": "Glen Burnie",
+        "postalCode": "03818",
+        "country": "GB"
+      },
+      "occupation": "Accountant",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 11282,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "FQ1SYHKSA",
+        "issueDate": "2025-11-25",
+        "expiryDate": "2035-11-25"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00018",
+      "fullName": "Maxie Goodwin",
+      "dateOfBirth": "1987-04-15",
+      "nationality": "CA",
+      "countryOfResidence": "CA",
+      "email": "maxie.goodwin77@example.com",
+      "phone": "+18384373511",
+      "address": {
+        "street": "941 Wilderman Unions",
+        "city": "Welchstead",
+        "postalCode": "92048",
+        "country": "CA"
+      },
+      "occupation": "Accountant",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 5194,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "RM7CHQWLC",
+        "issueDate": "2024-10-24",
+        "expiryDate": "2034-10-24"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00019",
+      "fullName": "Wilfrid Terry",
+      "dateOfBirth": "1969-12-20",
+      "nationality": "PA",
+      "countryOfResidence": "PA",
+      "email": "wilfrid.terry58@example.com",
+      "phone": "+19642164760",
+      "address": {
+        "street": "35147 Brakus Landing",
+        "city": "Wittingshire",
+        "postalCode": "76326-3460",
+        "country": "PA"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 3570,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "OEV7OSDCC",
+        "issueDate": "2026-05-13",
+        "expiryDate": "2036-05-13"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00020",
+      "fullName": "Gracie Koepp",
+      "dateOfBirth": "2003-12-22",
+      "nationality": "CO",
+      "countryOfResidence": "CO",
+      "email": "gracie_koepp39@example.com",
+      "phone": "+15998898055",
+      "address": {
+        "street": "65646 Green Close",
+        "city": "Bechtelarmouth",
+        "postalCode": "70309-7799",
+        "country": "CO"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 7651,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "RIIZIY3U3",
+        "issueDate": "2023-06-01",
+        "expiryDate": "2033-06-01"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00021",
+      "fullName": "Sandrine Bosco",
+      "dateOfBirth": "1956-10-20",
+      "nationality": "MX",
+      "countryOfResidence": "MX",
+      "email": "sandrine.bosco@example.com",
+      "phone": "+16664323805",
+      "address": {
+        "street": "7278 Princess Street",
+        "city": "Altenwerthberg",
+        "postalCode": "97515-0519",
+        "country": "MX"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 13174,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "PRVJTOA6W",
+        "issueDate": "2022-04-22",
+        "expiryDate": "2032-04-22"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00022",
+      "fullName": "Uriah Cassin",
+      "dateOfBirth": "1949-09-07",
+      "nationality": "CO",
+      "countryOfResidence": "CO",
+      "email": "uriah.cassin@example.com",
+      "phone": "+15984468432",
+      "address": {
+        "street": "3064 Marks Harbors",
+        "city": "Winston-Salem",
+        "postalCode": "43232-6735",
+        "country": "CO"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 7724,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "LFLAY3R22",
+        "issueDate": "2024-03-29",
+        "expiryDate": "2034-03-29"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00023",
+      "fullName": "Nikita Berge",
+      "dateOfBirth": "1992-02-18",
+      "nationality": "FR",
+      "countryOfResidence": "FR",
+      "email": "nikita.berge@example.com",
+      "phone": "+15762970146",
+      "address": {
+        "street": "797 Delta Passage",
+        "city": "Coon Rapids",
+        "postalCode": "44359-8880",
+        "country": "FR"
+      },
+      "occupation": "Retail Manager",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 11041,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "ZHA7UNQYO",
+        "issueDate": "2020-02-19",
+        "expiryDate": "2030-02-19"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00024",
+      "fullName": "Domenick Bergstrom",
+      "dateOfBirth": "1997-12-01",
+      "nationality": "NG",
+      "countryOfResidence": "NG",
+      "email": "domenick.bergstrom91@example.com",
+      "phone": "+16816621724",
+      "address": {
+        "street": "46684 Koch Forge",
+        "city": "South Mortimershire",
+        "postalCode": "44093-5649",
+        "country": "NG"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 1029,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "789SL92HH",
+        "issueDate": "2023-08-18",
+        "expiryDate": "2033-08-18"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00025",
+      "fullName": "Kristopher Schinner",
+      "dateOfBirth": "1975-05-04",
+      "nationality": "US",
+      "countryOfResidence": "US",
+      "email": "kristopher_schinner27@example.com",
+      "phone": "+19176720149",
+      "address": {
+        "street": "61455 E River Road",
+        "city": "South Thomas",
+        "postalCode": "82609-4979",
+        "country": "US"
+      },
+      "occupation": "Retail Manager",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 525,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "90ZII7QHH",
+        "issueDate": "2025-06-16",
+        "expiryDate": "2035-06-16"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00026",
+      "fullName": "Easton Johns",
+      "dateOfBirth": "1954-12-20",
+      "nationality": "GB",
+      "countryOfResidence": "GB",
+      "email": "easton.johns@example.com",
+      "phone": "+12246830842",
+      "address": {
+        "street": "6845 Al Parkways",
+        "city": "Worcester",
+        "postalCode": "47512-7165",
+        "country": "GB"
+      },
+      "occupation": "Teacher",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 1064,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "X3L2QRP0I",
+        "issueDate": "2019-06-14",
+        "expiryDate": "2029-06-14"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00027",
+      "fullName": "Ian Smitham",
+      "dateOfBirth": "1952-06-13",
+      "nationality": "MM",
+      "countryOfResidence": "MM",
+      "email": "ian.smitham42@example.com",
+      "phone": "+12513241947",
+      "address": {
+        "street": "289 Alexandra Road",
+        "city": "Theresaside",
+        "postalCode": "82504-0695",
+        "country": "MM"
+      },
+      "occupation": "Electrician",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 11440,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "C7QOKLGYO",
+        "issueDate": "2019-04-22",
+        "expiryDate": "2029-04-22"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00028",
+      "fullName": "Winona Beier",
+      "dateOfBirth": "1947-07-15",
+      "nationality": "AU",
+      "countryOfResidence": "AU",
+      "email": "winona_beier@example.com",
+      "phone": "+14968998433",
+      "address": {
+        "street": "827 Juniper Close",
+        "city": "Jarrettborough",
+        "postalCode": "17900-6166",
+        "country": "AU"
+      },
+      "occupation": "Teacher",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 667,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "YHUEQZVK4",
+        "issueDate": "2019-02-22",
+        "expiryDate": "2029-02-22"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00029",
+      "fullName": "Francisco McGlynn",
+      "dateOfBirth": "1949-08-23",
+      "nationality": "JP",
+      "countryOfResidence": "JP",
+      "email": "francisco.mcglynn@example.com",
+      "phone": "+15705995466",
+      "address": {
+        "street": "619 Haley Burgs",
+        "city": "Lake Alexie",
+        "postalCode": "96969",
+        "country": "JP"
+      },
+      "occupation": "Student",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 4090,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "6FU8HAO83",
+        "issueDate": "2018-11-26",
+        "expiryDate": "2028-11-26"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00030",
+      "fullName": "Maud Smith",
+      "dateOfBirth": "2002-05-05",
+      "nationality": "ES",
+      "countryOfResidence": "ES",
+      "email": "maud.smith10@example.com",
+      "phone": "+19803692858",
+      "address": {
+        "street": "181 Brook Lane",
+        "city": "East Laurianeport",
+        "postalCode": "85104",
+        "country": "ES"
+      },
+      "occupation": "Student",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 11711,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "YEFJBACNK",
+        "issueDate": "2022-06-15",
+        "expiryDate": "2032-06-15"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00031",
+      "fullName": "Fredy Crona",
+      "dateOfBirth": "1962-12-19",
+      "nationality": "JP",
+      "countryOfResidence": "JP",
+      "email": "fredy.crona@example.com",
+      "phone": "+12202135857",
+      "address": {
+        "street": "70125 Schneider Grove",
+        "city": "Emelyburgh",
+        "postalCode": "27983",
+        "country": "JP"
+      },
+      "occupation": "Teacher",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 2092,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "UCXNDEOIE",
+        "issueDate": "2020-09-24",
+        "expiryDate": "2030-09-24"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00032",
+      "fullName": "Kaylee Rogahn",
+      "dateOfBirth": "1970-03-25",
+      "nationality": "CA",
+      "countryOfResidence": "CA",
+      "email": "kaylee.rogahn@example.com",
+      "phone": "+18366506910",
+      "address": {
+        "street": "86648 Anais Union",
+        "city": "Port Orange",
+        "postalCode": "27311-9096",
+        "country": "CA"
+      },
+      "occupation": "Graphic Designer",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 13775,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "UG7RMTP74",
+        "issueDate": "2024-06-02",
+        "expiryDate": "2034-06-02"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00033",
+      "fullName": "Alisa Schroeder",
+      "dateOfBirth": "1999-01-20",
+      "nationality": "GB",
+      "countryOfResidence": "GB",
+      "email": "alisa.schroeder73@example.com",
+      "phone": "+17052348115",
+      "address": {
+        "street": "5345 Champlin Glen",
+        "city": "New Eusebio",
+        "postalCode": "85889",
+        "country": "GB"
+      },
+      "occupation": "Graphic Designer",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 2567,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "RT6N2NGH5",
+        "issueDate": "2018-07-06",
+        "expiryDate": "2028-07-06"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00034",
+      "fullName": "Ottis Hodkiewicz",
+      "dateOfBirth": "1960-10-05",
+      "nationality": "ES",
+      "countryOfResidence": "ES",
+      "email": "ottis.hodkiewicz@example.com",
+      "phone": "+16973283670",
+      "address": {
+        "street": "7910 The Glebe",
+        "city": "Abshireside",
+        "postalCode": "27728-9277",
+        "country": "ES"
+      },
+      "occupation": "Retired",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 5776,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "P3US99Y5O",
+        "issueDate": "2025-09-04",
+        "expiryDate": "2035-09-04"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00035",
+      "fullName": "Jesus Jacobson",
+      "dateOfBirth": "2007-04-04",
+      "nationality": "FR",
+      "countryOfResidence": "FR",
+      "email": "jesus_jacobson@example.com",
+      "phone": "+12515396898",
+      "address": {
+        "street": "56507 Beahan Loaf",
+        "city": "South Dayana",
+        "postalCode": "86100-6572",
+        "country": "FR"
+      },
+      "occupation": "Retired",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 10601,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "OI6GKUBUP",
+        "issueDate": "2021-08-16",
+        "expiryDate": "2031-08-16"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00036",
+      "fullName": "Tia Leuschke",
+      "dateOfBirth": "1949-08-12",
+      "nationality": "CO",
+      "countryOfResidence": "CO",
+      "email": "tia_leuschke@example.com",
+      "phone": "+18549611211",
+      "address": {
+        "street": "43965 O'Hara Ramp",
+        "city": "League City",
+        "postalCode": "32668",
+        "country": "CO"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 1011,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "AKXH4KQRT",
+        "issueDate": "2026-03-31",
+        "expiryDate": "2036-03-31"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00037",
+      "fullName": "Ernesto Hoeger-Gerlach",
+      "dateOfBirth": "1997-04-29",
+      "nationality": "JP",
+      "countryOfResidence": "JP",
+      "email": "ernesto_hoeger-gerlach@example.com",
+      "phone": "+12384549120",
+      "address": {
+        "street": "1214 Water Lane",
+        "city": "New Lesly",
+        "postalCode": "75136",
+        "country": "JP"
+      },
+      "occupation": "Retail Manager",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 6266,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "EVGGXK0IC",
+        "issueDate": "2026-04-08",
+        "expiryDate": "2036-04-08"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00038",
+      "fullName": "Braulio Grimes-Fay",
+      "dateOfBirth": "1997-09-15",
+      "nationality": "GB",
+      "countryOfResidence": "GB",
+      "email": "braulio.grimes-fay43@example.com",
+      "phone": "+18975484675",
+      "address": {
+        "street": "46128 Kathleen Oval",
+        "city": "MacGyverfort",
+        "postalCode": "47637-4541",
+        "country": "GB"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 5131,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "EYAZUZTAL",
+        "issueDate": "2024-05-07",
+        "expiryDate": "2034-05-07"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00039",
+      "fullName": "Tiana Bartoletti",
+      "dateOfBirth": "1962-04-13",
+      "nationality": "FR",
+      "countryOfResidence": "FR",
+      "email": "tiana.bartoletti@example.com",
+      "phone": "+18124937797",
+      "address": {
+        "street": "1746 Rosenbaum Crescent",
+        "city": "Port Isacbury",
+        "postalCode": "55673",
+        "country": "FR"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 8927,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "VUH1JV4HS",
+        "issueDate": "2024-01-31",
+        "expiryDate": "2034-01-31"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00040",
+      "fullName": "Johann Ullrich",
+      "dateOfBirth": "2005-12-05",
+      "nationality": "CA",
+      "countryOfResidence": "CA",
+      "email": "johann_ullrich89@example.com",
+      "phone": "+19684446690",
+      "address": {
+        "street": "84521 Delaney Common",
+        "city": "Caroleberg",
+        "postalCode": "90005-9055",
+        "country": "CA"
+      },
+      "occupation": "Student",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 10079,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "1JF6N39EZ",
+        "issueDate": "2023-12-14",
+        "expiryDate": "2033-12-14"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00041",
+      "fullName": "Vincent Smitham",
+      "dateOfBirth": "2002-06-29",
+      "nationality": "JP",
+      "countryOfResidence": "JP",
+      "email": "vincent.smitham3@example.com",
+      "phone": "+12583299657",
+      "address": {
+        "street": "2575 Cyrus Corners",
+        "city": "Port Bruceport",
+        "postalCode": "70210",
+        "country": "JP"
+      },
+      "occupation": "Retail Manager",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 13905,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "9OF2B2WTH",
+        "issueDate": "2024-03-03",
+        "expiryDate": "2034-03-03"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00042",
+      "fullName": "Bernice Dare",
+      "dateOfBirth": "1991-12-01",
+      "nationality": "CA",
+      "countryOfResidence": "CA",
+      "email": "bernice.dare@example.com",
+      "phone": "+15333183220",
+      "address": {
+        "street": "70631 Cale Mountain",
+        "city": "Ornworth",
+        "postalCode": "06327",
+        "country": "CA"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 13844,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "ZF41CUIEI",
+        "issueDate": "2019-01-07",
+        "expiryDate": "2029-01-07"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00043",
+      "fullName": "Nikko Romaguera",
+      "dateOfBirth": "1968-11-02",
+      "nationality": "DE",
+      "countryOfResidence": "DE",
+      "email": "nikko.romaguera88@example.com",
+      "phone": "+16437725509",
+      "address": {
+        "street": "4820 Conor Lakes",
+        "city": "Jacobsborough",
+        "postalCode": "00757-4052",
+        "country": "DE"
+      },
+      "occupation": "Retired",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 1561,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "HDE674T18",
+        "issueDate": "2024-09-10",
+        "expiryDate": "2034-09-10"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00044",
+      "fullName": "Chanel Bayer",
+      "dateOfBirth": "1996-07-28",
+      "nationality": "JP",
+      "countryOfResidence": "JP",
+      "email": "chanel_bayer79@example.com",
+      "phone": "+15959873145",
+      "address": {
+        "street": "50376 Sporer Bypass",
+        "city": "Treutelstead",
+        "postalCode": "86304-0208",
+        "country": "JP"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 8580,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "TKXYDCN9W",
+        "issueDate": "2022-05-20",
+        "expiryDate": "2032-05-20"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00045",
+      "fullName": "Corene Heaney",
+      "dateOfBirth": "1954-09-23",
+      "nationality": "AU",
+      "countryOfResidence": "AU",
+      "email": "corene_heaney31@example.com",
+      "phone": "+12723286699",
+      "address": {
+        "street": "596 Birch Close",
+        "city": "Port Kiannaland",
+        "postalCode": "25567",
+        "country": "AU"
+      },
+      "occupation": "Accountant",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 8495,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "8KFB1B2U5",
+        "issueDate": "2018-12-27",
+        "expiryDate": "2028-12-27"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00046",
+      "fullName": "Ari Kris",
+      "dateOfBirth": "1951-10-17",
+      "nationality": "AU",
+      "countryOfResidence": "AU",
+      "email": "ari.kris14@example.com",
+      "phone": "+12005185230",
+      "address": {
+        "street": "4739 S Railroad Street",
+        "city": "Ceasarton",
+        "postalCode": "28571",
+        "country": "AU"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 14184,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "ME99787KC",
+        "issueDate": "2020-04-23",
+        "expiryDate": "2030-04-23"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00047",
+      "fullName": "Gisselle Jakubowski",
+      "dateOfBirth": "1995-12-29",
+      "nationality": "FR",
+      "countryOfResidence": "FR",
+      "email": "gisselle_jakubowski@example.com",
+      "phone": "+18168196504",
+      "address": {
+        "street": "362 Moore Flats",
+        "city": "Milfordfield",
+        "postalCode": "30075-8798",
+        "country": "FR"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 1812,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "40VX88CDQ",
+        "issueDate": "2018-06-11",
+        "expiryDate": "2028-06-11"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00048",
+      "fullName": "Chelsea Rath",
+      "dateOfBirth": "1947-08-17",
+      "nationality": "AU",
+      "countryOfResidence": "AU",
+      "email": "chelsea_rath74@example.com",
+      "phone": "+18965772983",
+      "address": {
+        "street": "315 Schneider Cliff",
+        "city": "Horaceboro",
+        "postalCode": "92254-9818",
+        "country": "AU"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 11141,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "9AOZLEUA7",
+        "issueDate": "2026-04-02",
+        "expiryDate": "2036-04-02"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00049",
+      "fullName": "Kip Schimmel",
+      "dateOfBirth": "1973-10-05",
+      "nationality": "CA",
+      "countryOfResidence": "CA",
+      "email": "kip.schimmel@example.com",
+      "phone": "+19846425612",
+      "address": {
+        "street": "831 Destany Parks",
+        "city": "Alfonzofurt",
+        "postalCode": "14027",
+        "country": "CA"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 2810,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "Y5YMJ4SYL",
+        "issueDate": "2025-09-30",
+        "expiryDate": "2035-09-30"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00050",
+      "fullName": "Lucius Romaguera",
+      "dateOfBirth": "1988-01-24",
+      "nationality": "CO",
+      "countryOfResidence": "CO",
+      "email": "lucius.romaguera@example.com",
+      "phone": "+18913466062",
+      "address": {
+        "street": "871 Grady Spring",
+        "city": "New Claud",
+        "postalCode": "99617-2237",
+        "country": "CO"
+      },
+      "occupation": "Retail Manager",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 8474,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "22WJLLMHO",
+        "issueDate": "2024-10-26",
+        "expiryDate": "2034-10-26"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00051",
+      "fullName": "Heaven Wintheiser",
+      "dateOfBirth": "1995-03-19",
+      "nationality": "US",
+      "countryOfResidence": "US",
+      "email": "heaven.wintheiser@example.com",
+      "phone": "+14486399480",
+      "address": {
+        "street": "202 Hill Street",
+        "city": "Lake Gretchen",
+        "postalCode": "44134",
+        "country": "US"
+      },
+      "occupation": "Graphic Designer",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 11203,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "LUN7ZIJM9",
+        "issueDate": "2020-03-15",
+        "expiryDate": "2030-03-15"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00052",
+      "fullName": "Violet O'Kon",
+      "dateOfBirth": "1981-04-18",
+      "nationality": "CO",
+      "countryOfResidence": "CO",
+      "email": "violet.okon@example.com",
+      "phone": "+15016963656",
+      "address": {
+        "street": "7941 Main Avenue",
+        "city": "Trudiehaven",
+        "postalCode": "22791",
+        "country": "CO"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 7653,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "YSDGLSR2V",
+        "issueDate": "2018-09-10",
+        "expiryDate": "2028-09-10"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00053",
+      "fullName": "Jacquelyn Haley",
+      "dateOfBirth": "2002-01-04",
+      "nationality": "MX",
+      "countryOfResidence": "MX",
+      "email": "jacquelyn.haley69@example.com",
+      "phone": "+17784327012",
+      "address": {
+        "street": "7554 Kitty Park",
+        "city": "Lake Gabriel",
+        "postalCode": "01372",
+        "country": "MX"
+      },
+      "occupation": "Retail Manager",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 6225,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "GKIFS5NXC",
+        "issueDate": "2026-07-28",
+        "expiryDate": "2036-07-28"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00054",
+      "fullName": "Seth Price",
+      "dateOfBirth": "1982-01-20",
+      "nationality": "CO",
+      "countryOfResidence": "CO",
+      "email": "seth_price85@example.com",
+      "phone": "+13299631328",
+      "address": {
+        "street": "468 Isidro Street",
+        "city": "Addieworth",
+        "postalCode": "63726-7600",
+        "country": "CO"
+      },
+      "occupation": "Accountant",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 10405,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "QTZDOM0FL",
+        "issueDate": "2024-08-24",
+        "expiryDate": "2034-08-24"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00055",
+      "fullName": "Alysa White",
+      "dateOfBirth": "1990-03-27",
+      "nationality": "MX",
+      "countryOfResidence": "MX",
+      "email": "alysa.white84@example.com",
+      "phone": "+19174641563",
+      "address": {
+        "street": "6905 Daugherty Landing",
+        "city": "Lake Emmett",
+        "postalCode": "12741-5891",
+        "country": "MX"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 8294,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "BYPUY1BLX",
+        "issueDate": "2022-12-09",
+        "expiryDate": "2032-12-09"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00056",
+      "fullName": "Jaeden Gerhold",
+      "dateOfBirth": "2004-12-17",
+      "nationality": "US",
+      "countryOfResidence": "US",
+      "email": "jaeden.gerhold34@example.com",
+      "phone": "+13993834421",
+      "address": {
+        "street": "536 Reichel Isle",
+        "city": "Reynoldberg",
+        "postalCode": "22854",
+        "country": "US"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 11414,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "E5FGZ4D6C",
+        "issueDate": "2018-09-07",
+        "expiryDate": "2028-09-07"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00057",
+      "fullName": "Bennie Ebert",
+      "dateOfBirth": "1992-11-04",
+      "nationality": "MX",
+      "countryOfResidence": "MX",
+      "email": "bennie.ebert82@example.com",
+      "phone": "+15596775643",
+      "address": {
+        "street": "5465 Jeremie Mountains",
+        "city": "Stehrtown",
+        "postalCode": "13214-2321",
+        "country": "MX"
+      },
+      "occupation": "Retired",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 2971,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "F2U97PKQW",
+        "issueDate": "2024-06-14",
+        "expiryDate": "2034-06-14"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00058",
+      "fullName": "Abdullah Macejkovic",
+      "dateOfBirth": "2005-09-18",
+      "nationality": "DE",
+      "countryOfResidence": "DE",
+      "email": "abdullah.macejkovic@example.com",
+      "phone": "+19314495446",
+      "address": {
+        "street": "81260 Chapel Road",
+        "city": "Huntington Park",
+        "postalCode": "65490",
+        "country": "DE"
+      },
+      "occupation": "Graphic Designer",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 10300,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "ZUMPHN0VM",
+        "issueDate": "2025-05-18",
+        "expiryDate": "2035-05-18"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00059",
+      "fullName": "Lilyan Hilll",
+      "dateOfBirth": "1948-10-16",
+      "nationality": "US",
+      "countryOfResidence": "US",
+      "email": "lilyan_hilll@example.com",
+      "phone": "+17184377164",
+      "address": {
+        "street": "296 Adrianna Wall",
+        "city": "New Dorthy",
+        "postalCode": "77863-8151",
+        "country": "US"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 5256,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "N0M69SQ1U",
+        "issueDate": "2024-04-03",
+        "expiryDate": "2034-04-03"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00060",
+      "fullName": "Gracie Gleason",
+      "dateOfBirth": "1972-12-05",
+      "nationality": "US",
+      "countryOfResidence": "US",
+      "email": "gracie.gleason@example.com",
+      "phone": "+16278325953",
+      "address": {
+        "street": "8182 Laburnum Grove",
+        "city": "Providence",
+        "postalCode": "46037",
+        "country": "US"
+      },
+      "occupation": "Student",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 2748,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "LJG3426BF",
+        "issueDate": "2019-11-01",
+        "expiryDate": "2029-11-01"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00061",
+      "fullName": "Ford Schoen",
+      "dateOfBirth": "1951-09-28",
+      "nationality": "AU",
+      "countryOfResidence": "AU",
+      "email": "ford_schoen@example.com",
+      "phone": "+15929438652",
+      "address": {
+        "street": "606 Water Lane",
+        "city": "Plano",
+        "postalCode": "43878",
+        "country": "AU"
+      },
+      "occupation": "Graphic Designer",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 1710,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "CH3QPYNAJ",
+        "issueDate": "2024-03-04",
+        "expiryDate": "2034-03-04"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00062",
+      "fullName": "Julia Jakubowski",
+      "dateOfBirth": "1973-01-28",
+      "nationality": "CA",
+      "countryOfResidence": "CA",
+      "email": "julia_jakubowski@example.com",
+      "phone": "+12283588185",
+      "address": {
+        "street": "58516 Cronin Fields",
+        "city": "Baytown",
+        "postalCode": "92286",
+        "country": "CA"
+      },
+      "occupation": "Electrician",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 13637,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "62QZ9KFKO",
+        "issueDate": "2024-08-15",
+        "expiryDate": "2034-08-15"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00063",
+      "fullName": "Kenyatta Gottlieb",
+      "dateOfBirth": "1997-09-23",
+      "nationality": "FR",
+      "countryOfResidence": "FR",
+      "email": "kenyatta.gottlieb@example.com",
+      "phone": "+16567028886",
+      "address": {
+        "street": "96157 Larson Harbors",
+        "city": "Gottliebworth",
+        "postalCode": "01187-2603",
+        "country": "FR"
+      },
+      "occupation": "Retired",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 4010,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "G9FY9QNM1",
+        "issueDate": "2026-04-14",
+        "expiryDate": "2036-04-14"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00064",
+      "fullName": "Dessie Hills",
+      "dateOfBirth": "1949-06-17",
+      "nationality": "ZA",
+      "countryOfResidence": "ZA",
+      "email": "dessie.hills99@example.com",
+      "phone": "+19758575761",
+      "address": {
+        "street": "798 Lesch Brook",
+        "city": "Koeppcester",
+        "postalCode": "05490-0020",
+        "country": "ZA"
+      },
+      "occupation": "Accountant",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 7542,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "S1SXTCLBJ",
+        "issueDate": "2026-10-25",
+        "expiryDate": "2036-10-25"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00065",
+      "fullName": "Shaylee Hintz",
+      "dateOfBirth": "1996-12-23",
+      "nationality": "FR",
+      "countryOfResidence": "FR",
+      "email": "shaylee.hintz54@example.com",
+      "phone": "+18507482853",
+      "address": {
+        "street": "2944 Pinfold Lane",
+        "city": "Taliahaven",
+        "postalCode": "71154",
+        "country": "FR"
+      },
+      "occupation": "Graphic Designer",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 1367,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "71W3CM513",
+        "issueDate": "2019-08-31",
+        "expiryDate": "2029-08-31"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00066",
+      "fullName": "Cedrick Donnelly",
+      "dateOfBirth": "2001-09-29",
+      "nationality": "AU",
+      "countryOfResidence": "AU",
+      "email": "cedrick.donnelly@example.com",
+      "phone": "+18656265230",
+      "address": {
+        "street": "7573 Schimmel Track",
+        "city": "West Valley City",
+        "postalCode": "33564",
+        "country": "AU"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 5404,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "ZOHUSQI0T",
+        "issueDate": "2021-02-11",
+        "expiryDate": "2031-02-11"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00067",
+      "fullName": "Johnpaul Orn",
+      "dateOfBirth": "1966-10-08",
+      "nationality": "US",
+      "countryOfResidence": "US",
+      "email": "johnpaul.orn78@example.com",
+      "phone": "+19739762418",
+      "address": {
+        "street": "35821 Roy Rue",
+        "city": "Port Araborough",
+        "postalCode": "54551-0119",
+        "country": "US"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 2121,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "XM6H8DW8B",
+        "issueDate": "2019-08-05",
+        "expiryDate": "2029-08-05"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00068",
+      "fullName": "Sydni Ledner",
+      "dateOfBirth": "1950-01-10",
+      "nationality": "CO",
+      "countryOfResidence": "CO",
+      "email": "sydni.ledner@example.com",
+      "phone": "+19733305806",
+      "address": {
+        "street": "140 N Central Avenue",
+        "city": "Leesburg",
+        "postalCode": "16068-2763",
+        "country": "CO"
+      },
+      "occupation": "Retired",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 13223,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "QXLM0VX9F",
+        "issueDate": "2021-04-10",
+        "expiryDate": "2031-04-10"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00069",
+      "fullName": "Cody Jakubowski",
+      "dateOfBirth": "1965-04-25",
+      "nationality": "DE",
+      "countryOfResidence": "DE",
+      "email": "cody_jakubowski@example.com",
+      "phone": "+19743424947",
+      "address": {
+        "street": "92694 Shanahan Extension",
+        "city": "Lake Nicklaus",
+        "postalCode": "42349-3833",
+        "country": "DE"
+      },
+      "occupation": "Teacher",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 10780,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "8PCTSBVHA",
+        "issueDate": "2026-08-08",
+        "expiryDate": "2036-08-08"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00070",
+      "fullName": "Jackeline Kirlin",
+      "dateOfBirth": "1995-09-02",
+      "nationality": "DE",
+      "countryOfResidence": "DE",
+      "email": "jackeline.kirlin@example.com",
+      "phone": "+16668229329",
+      "address": {
+        "street": "9051 Morissette Passage",
+        "city": "Redmond",
+        "postalCode": "49053",
+        "country": "DE"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 13729,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "C8T937LO2",
+        "issueDate": "2022-05-25",
+        "expiryDate": "2032-05-25"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00071",
+      "fullName": "Tanya Cremin",
+      "dateOfBirth": "1987-10-15",
+      "nationality": "ZA",
+      "countryOfResidence": "ZA",
+      "email": "tanya.cremin75@example.com",
+      "phone": "+19134947509",
+      "address": {
+        "street": "6863 N Harrison Street",
+        "city": "Fort Romaine",
+        "postalCode": "20156-0491",
+        "country": "ZA"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 5695,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "3B5X14HX9",
+        "issueDate": "2026-10-26",
+        "expiryDate": "2036-10-26"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00072",
+      "fullName": "Cornell McKenzie",
+      "dateOfBirth": "1967-09-04",
+      "nationality": "AU",
+      "countryOfResidence": "AU",
+      "email": "cornell_mckenzie@example.com",
+      "phone": "+16305217694",
+      "address": {
+        "street": "21725 Robel Point",
+        "city": "East Providence",
+        "postalCode": "44160",
+        "country": "AU"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 5737,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "SUCU14J2L",
+        "issueDate": "2020-03-21",
+        "expiryDate": "2030-03-21"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00073",
+      "fullName": "Stan Gutkowski",
+      "dateOfBirth": "1965-09-08",
+      "nationality": "IR",
+      "countryOfResidence": "IR",
+      "email": "stan.gutkowski25@example.com",
+      "phone": "+19524434573",
+      "address": {
+        "street": "3593 Barton Circles",
+        "city": "Delray Beach",
+        "postalCode": "66018",
+        "country": "IR"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 14590,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "U5295H7CN",
+        "issueDate": "2022-04-09",
+        "expiryDate": "2032-04-09"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00074",
+      "fullName": "Eloy Lowe-Boehm",
+      "dateOfBirth": "2001-03-26",
+      "nationality": "ES",
+      "countryOfResidence": "ES",
+      "email": "eloy.lowe-boehm@example.com",
+      "phone": "+13896881686",
+      "address": {
+        "street": "86406 College Street",
+        "city": "Roobton",
+        "postalCode": "58673-0982",
+        "country": "ES"
+      },
+      "occupation": "Accountant",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 12486,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "YKMNSPRV0",
+        "issueDate": "2019-05-07",
+        "expiryDate": "2029-05-07"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00075",
+      "fullName": "Jeffery Veum",
+      "dateOfBirth": "1959-08-08",
+      "nationality": "ES",
+      "countryOfResidence": "ES",
+      "email": "jeffery.veum@example.com",
+      "phone": "+19524271987",
+      "address": {
+        "street": "9746 Heaney Groves",
+        "city": "Woodbury",
+        "postalCode": "37556-3914",
+        "country": "ES"
+      },
+      "occupation": "Student",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 13781,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "Z8BTVU217",
+        "issueDate": "2017-12-20",
+        "expiryDate": "2027-12-20"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00076",
+      "fullName": "Gwendolyn Bosco",
+      "dateOfBirth": "1976-12-03",
+      "nationality": "PA",
+      "countryOfResidence": "PA",
+      "email": "gwendolyn_bosco@example.com",
+      "phone": "+19286799015",
+      "address": {
+        "street": "546 McDermott Ford",
+        "city": "New Olgaberg",
+        "postalCode": "31107-9417",
+        "country": "PA"
+      },
+      "occupation": "Electrician",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 519,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "CFSQH0Z54",
+        "issueDate": "2021-10-22",
+        "expiryDate": "2031-10-22"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00077",
+      "fullName": "Aileen Doyle",
+      "dateOfBirth": "1989-06-17",
+      "nationality": "VN",
+      "countryOfResidence": "VN",
+      "email": "aileen.doyle86@example.com",
+      "phone": "+18617470539",
+      "address": {
+        "street": "200 Doyle Junctions",
+        "city": "Marcosport",
+        "postalCode": "74407-7853",
+        "country": "VN"
+      },
+      "occupation": "Student",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 5083,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "1IPFUEQ3I",
+        "issueDate": "2022-10-19",
+        "expiryDate": "2032-10-19"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00078",
+      "fullName": "Lamar Christiansen",
+      "dateOfBirth": "1971-05-19",
+      "nationality": "CA",
+      "countryOfResidence": "CA",
+      "email": "lamar.christiansen@example.com",
+      "phone": "+19834596150",
+      "address": {
+        "street": "199 Schowalter Underpass",
+        "city": "Milpitas",
+        "postalCode": "13953-6325",
+        "country": "CA"
+      },
+      "occupation": "Retail Manager",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 8589,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "BF50L47O6",
+        "issueDate": "2018-07-07",
+        "expiryDate": "2028-07-07"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00079",
+      "fullName": "Lou Jacobson",
+      "dateOfBirth": "1974-03-05",
+      "nationality": "US",
+      "countryOfResidence": "US",
+      "email": "lou.jacobson@example.com",
+      "phone": "+18445647685",
+      "address": {
+        "street": "77654 Pinfold Lane",
+        "city": "North Cristal",
+        "postalCode": "30054",
+        "country": "US"
+      },
+      "occupation": "Student",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 5751,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "1S8O3WDCB",
+        "issueDate": "2025-03-09",
+        "expiryDate": "2035-03-09"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00080",
+      "fullName": "Walton Parisian",
+      "dateOfBirth": "1954-03-13",
+      "nationality": "GB",
+      "countryOfResidence": "GB",
+      "email": "walton_parisian@example.com",
+      "phone": "+14628334836",
+      "address": {
+        "street": "59225 Donnelly Rapid",
+        "city": "North Bridgetteport",
+        "postalCode": "58245-1131",
+        "country": "GB"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 1204,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "ZGGZIA3JY",
+        "issueDate": "2025-12-18",
+        "expiryDate": "2035-12-18"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00081",
+      "fullName": "Salvatore Kautzer",
+      "dateOfBirth": "1999-05-06",
+      "nationality": "US",
+      "countryOfResidence": "US",
+      "email": "salvatore_kautzer@example.com",
+      "phone": "+18008113516",
+      "address": {
+        "street": "23445 Irving Estate",
+        "city": "North Princess",
+        "postalCode": "13926-2370",
+        "country": "US"
+      },
+      "occupation": "Retail Manager",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 12691,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "EE4JNHXOE",
+        "issueDate": "2020-08-27",
+        "expiryDate": "2030-08-27"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00082",
+      "fullName": "Ambrose Schaefer",
+      "dateOfBirth": "2003-10-22",
+      "nationality": "DE",
+      "countryOfResidence": "DE",
+      "email": "ambrose.schaefer71@example.com",
+      "phone": "+12909168579",
+      "address": {
+        "street": "9913 Sigurd Parkway",
+        "city": "East Bartholomecester",
+        "postalCode": "00583-6354",
+        "country": "DE"
+      },
+      "occupation": "Teacher",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 8415,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "PLPNY2E9P",
+        "issueDate": "2019-12-09",
+        "expiryDate": "2029-12-09"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00083",
+      "fullName": "Branson Bosco-Yost",
+      "dateOfBirth": "2000-11-16",
+      "nationality": "CA",
+      "countryOfResidence": "CA",
+      "email": "branson_bosco-yost10@example.com",
+      "phone": "+19424091710",
+      "address": {
+        "street": "4048 Eugene Overpass",
+        "city": "Samland",
+        "postalCode": "77713",
+        "country": "CA"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 852,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "9ZXACKXC9",
+        "issueDate": "2024-10-24",
+        "expiryDate": "2034-10-24"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00084",
+      "fullName": "Ollie Daniel",
+      "dateOfBirth": "1988-06-27",
+      "nationality": "FR",
+      "countryOfResidence": "FR",
+      "email": "ollie_daniel@example.com",
+      "phone": "+14184959954",
+      "address": {
+        "street": "931 4th Street",
+        "city": "Fort Jackyburgh",
+        "postalCode": "77101",
+        "country": "FR"
+      },
+      "occupation": "Graphic Designer",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 10424,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "PI5FMMAQG",
+        "issueDate": "2025-07-24",
+        "expiryDate": "2035-07-24"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00085",
+      "fullName": "Samara Pacocha",
+      "dateOfBirth": "1966-09-03",
+      "nationality": "MX",
+      "countryOfResidence": "MX",
+      "email": "samara_pacocha@example.com",
+      "phone": "+19654882308",
+      "address": {
+        "street": "2536 Broad Lane",
+        "city": "New Haven",
+        "postalCode": "17099",
+        "country": "MX"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 6529,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "QINX69VAZ",
+        "issueDate": "2026-03-30",
+        "expiryDate": "2036-03-30"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00086",
+      "fullName": "Delta Yost",
+      "dateOfBirth": "2000-04-16",
+      "nationality": "US",
+      "countryOfResidence": "US",
+      "email": "delta.yost@example.com",
+      "phone": "+17832627900",
+      "address": {
+        "street": "8541 Feeney Islands",
+        "city": "Fresno",
+        "postalCode": "82042-1838",
+        "country": "US"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 2876,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "VFIKOX5XS",
+        "issueDate": "2018-12-31",
+        "expiryDate": "2028-12-31"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00087",
+      "fullName": "Shanelle Carroll",
+      "dateOfBirth": "1966-07-30",
+      "nationality": "AE",
+      "countryOfResidence": "AE",
+      "email": "shanelle.carroll@example.com",
+      "phone": "+18604370465",
+      "address": {
+        "street": "166 Devonshire Road",
+        "city": "Lake Madilyntown",
+        "postalCode": "41086-6325",
+        "country": "AE"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 12234,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "HAYTI9T96",
+        "issueDate": "2025-10-20",
+        "expiryDate": "2035-10-20"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00088",
+      "fullName": "Anahi Feeney",
+      "dateOfBirth": "1985-12-15",
+      "nationality": "DE",
+      "countryOfResidence": "DE",
+      "email": "anahi_feeney@example.com",
+      "phone": "+17556961854",
+      "address": {
+        "street": "374 Hoppe Oval",
+        "city": "Lake Danialfield",
+        "postalCode": "85092-3766",
+        "country": "DE"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 1144,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "1EAEMQW4C",
+        "issueDate": "2023-04-25",
+        "expiryDate": "2033-04-25"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00089",
+      "fullName": "Garland Daugherty-Schuster",
+      "dateOfBirth": "1981-06-25",
+      "nationality": "AU",
+      "countryOfResidence": "AU",
+      "email": "garland.daugherty-schuster3@example.com",
+      "phone": "+13594435838",
+      "address": {
+        "street": "59067 Lacy Parks",
+        "city": "Ortizstead",
+        "postalCode": "61201",
+        "country": "AU"
+      },
+      "occupation": "Student",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 12911,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "NCX1JWH9C",
+        "issueDate": "2024-04-14",
+        "expiryDate": "2034-04-14"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00090",
+      "fullName": "Milford Fay-Casper",
+      "dateOfBirth": "2002-02-06",
+      "nationality": "ZA",
+      "countryOfResidence": "ZA",
+      "email": "milford_fay-casper85@example.com",
+      "phone": "+12518922067",
+      "address": {
+        "street": "277 Bogan Trafficway",
+        "city": "Leilaberg",
+        "postalCode": "78016",
+        "country": "ZA"
+      },
+      "occupation": "Teacher",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 9695,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "CVYLPRAKT",
+        "issueDate": "2022-02-22",
+        "expiryDate": "2032-02-22"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00091",
+      "fullName": "Isabell Schneider",
+      "dateOfBirth": "1958-11-03",
+      "nationality": "AU",
+      "countryOfResidence": "AU",
+      "email": "isabell_schneider@example.com",
+      "phone": "+12134422254",
+      "address": {
+        "street": "38876 Koss Land",
+        "city": "New Mittieton",
+        "postalCode": "89151",
+        "country": "AU"
+      },
+      "occupation": "Electrician",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 7278,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "TAJYB9LX2",
+        "issueDate": "2023-05-05",
+        "expiryDate": "2033-05-05"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00092",
+      "fullName": "Josianne Koepp",
+      "dateOfBirth": "1961-04-10",
+      "nationality": "CA",
+      "countryOfResidence": "CA",
+      "email": "josianne_koepp@example.com",
+      "phone": "+13896197787",
+      "address": {
+        "street": "812 Deja Viaduct",
+        "city": "Port Elviestad",
+        "postalCode": "80532",
+        "country": "CA"
+      },
+      "occupation": "Student",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 8877,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "0CIHME8MB",
+        "issueDate": "2018-01-01",
+        "expiryDate": "2028-01-01"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00093",
+      "fullName": "Yolanda Bashirian",
+      "dateOfBirth": "2001-01-16",
+      "nationality": "CA",
+      "countryOfResidence": "CA",
+      "email": "yolanda_bashirian68@example.com",
+      "phone": "+15413157350",
+      "address": {
+        "street": "314 Birch Grove",
+        "city": "Jermaineberg",
+        "postalCode": "55536",
+        "country": "CA"
+      },
+      "occupation": "Retail Manager",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 5508,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "GGSYU58B4",
+        "issueDate": "2018-11-16",
+        "expiryDate": "2028-11-16"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00094",
+      "fullName": "Denis Mayert",
+      "dateOfBirth": "1989-03-21",
+      "nationality": "PA",
+      "countryOfResidence": "PA",
+      "email": "denis_mayert@example.com",
+      "phone": "+13329847366",
+      "address": {
+        "street": "238 Martin Luther King Jr Boulevard",
+        "city": "Schillerview",
+        "postalCode": "60481-0730",
+        "country": "PA"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 14575,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "8CCJPFFBF",
+        "issueDate": "2020-01-26",
+        "expiryDate": "2030-01-26"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00095",
+      "fullName": "Mortimer McKenzie",
+      "dateOfBirth": "1948-05-29",
+      "nationality": "NG",
+      "countryOfResidence": "NG",
+      "email": "mortimer.mckenzie37@example.com",
+      "phone": "+16672174267",
+      "address": {
+        "street": "476 Rippin Spur",
+        "city": "Herzogstad",
+        "postalCode": "16249",
+        "country": "NG"
+      },
+      "occupation": "Electrician",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 7822,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "BOMPGV78W",
+        "issueDate": "2022-01-13",
+        "expiryDate": "2032-01-13"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00096",
+      "fullName": "Chaim Bergstrom",
+      "dateOfBirth": "1950-08-14",
+      "nationality": "MX",
+      "countryOfResidence": "MX",
+      "email": "chaim_bergstrom41@example.com",
+      "phone": "+15856541701",
+      "address": {
+        "street": "983 Vella Court",
+        "city": "Port Arthurport",
+        "postalCode": "43745",
+        "country": "MX"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 3188,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "7YAUHMKRE",
+        "issueDate": "2021-09-14",
+        "expiryDate": "2031-09-14"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00097",
+      "fullName": "Alize Medhurst",
+      "dateOfBirth": "1987-07-12",
+      "nationality": "MX",
+      "countryOfResidence": "MX",
+      "email": "alize.medhurst5@example.com",
+      "phone": "+19458961584",
+      "address": {
+        "street": "42507 Hayden Green",
+        "city": "Tampa",
+        "postalCode": "08687-6538",
+        "country": "MX"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 6199,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "5CQNI4VM6",
+        "issueDate": "2025-05-06",
+        "expiryDate": "2035-05-06"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00098",
+      "fullName": "Jan Denesik",
+      "dateOfBirth": "1961-10-15",
+      "nationality": "ES",
+      "countryOfResidence": "ES",
+      "email": "jan.denesik97@example.com",
+      "phone": "+18008258228",
+      "address": {
+        "street": "515 W Central Avenue",
+        "city": "New Adeletown",
+        "postalCode": "68555-5781",
+        "country": "ES"
+      },
+      "occupation": "Retail Manager",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 1837,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "PH375MAJ8",
+        "issueDate": "2022-10-15",
+        "expiryDate": "2032-10-15"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00099",
+      "fullName": "Rosamond Wisozk",
+      "dateOfBirth": "1953-05-15",
+      "nationality": "US",
+      "countryOfResidence": "US",
+      "email": "rosamond_wisozk@example.com",
+      "phone": "+18773809064",
+      "address": {
+        "street": "196 N East Street",
+        "city": "McKenziefield",
+        "postalCode": "93399-7057",
+        "country": "US"
+      },
+      "occupation": "Retail Manager",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 9332,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "A3YSVHIRM",
+        "issueDate": "2024-10-11",
+        "expiryDate": "2034-10-11"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00100",
+      "fullName": "Germaine Hettinger",
+      "dateOfBirth": "1995-05-09",
+      "nationality": "ES",
+      "countryOfResidence": "ES",
+      "email": "germaine_hettinger62@example.com",
+      "phone": "+17105239907",
+      "address": {
+        "street": "82162 Calista Inlet",
+        "city": "West Newtonfield",
+        "postalCode": "24748",
+        "country": "ES"
+      },
+      "occupation": "Graphic Designer",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 12190,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "B5FC32HNE",
+        "issueDate": "2025-05-15",
+        "expiryDate": "2035-05-15"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00101",
+      "fullName": "Lisandro Morar",
+      "dateOfBirth": "1961-02-18",
+      "nationality": "VN",
+      "countryOfResidence": "VN",
+      "email": "lisandro_morar@example.com",
+      "phone": "+13859270068",
+      "address": {
+        "street": "78786 Chad Meadow",
+        "city": "Joliecester",
+        "postalCode": "80707",
+        "country": "VN"
+      },
+      "occupation": "Retail Manager",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 2908,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "F100EC6WZ",
+        "issueDate": "2019-10-22",
+        "expiryDate": "2029-10-22"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00102",
+      "fullName": "Isobel Fahey",
+      "dateOfBirth": "1948-12-20",
+      "nationality": "CA",
+      "countryOfResidence": "CA",
+      "email": "isobel_fahey96@example.com",
+      "phone": "+16373263171",
+      "address": {
+        "street": "247 The Ridgeway",
+        "city": "Lake Nasirstad",
+        "postalCode": "05544-3825",
+        "country": "CA"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 13612,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "NF4XQKY2F",
+        "issueDate": "2025-04-26",
+        "expiryDate": "2035-04-26"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00103",
+      "fullName": "Carroll Zemlak",
+      "dateOfBirth": "1954-12-28",
+      "nationality": "FR",
+      "countryOfResidence": "FR",
+      "email": "carroll.zemlak75@example.com",
+      "phone": "+16858870173",
+      "address": {
+        "street": "8424 Crona Forks",
+        "city": "Andersonstad",
+        "postalCode": "79563",
+        "country": "FR"
+      },
+      "occupation": "Electrician",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 3411,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "EKBE8WKFC",
+        "issueDate": "2025-11-21",
+        "expiryDate": "2035-11-21"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00104",
+      "fullName": "Nels Yundt",
+      "dateOfBirth": "1963-09-13",
+      "nationality": "MX",
+      "countryOfResidence": "MX",
+      "email": "nels_yundt@example.com",
+      "phone": "+14654900193",
+      "address": {
+        "street": "2563 Charles Street",
+        "city": "Viviennebury",
+        "postalCode": "57524-7506",
+        "country": "MX"
+      },
+      "occupation": "Student",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 14826,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "J01LN4VET",
+        "issueDate": "2023-10-06",
+        "expiryDate": "2033-10-06"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00105",
+      "fullName": "Raheem Gleason",
+      "dateOfBirth": "1950-01-18",
+      "nationality": "ES",
+      "countryOfResidence": "ES",
+      "email": "raheem.gleason@example.com",
+      "phone": "+18094062985",
+      "address": {
+        "street": "39456 Cedar Avenue",
+        "city": "Lazaroshire",
+        "postalCode": "14616",
+        "country": "ES"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 2624,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "14HBDP0EQ",
+        "issueDate": "2024-11-16",
+        "expiryDate": "2034-11-16"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00106",
+      "fullName": "Laury Lesch",
+      "dateOfBirth": "1954-10-02",
+      "nationality": "CO",
+      "countryOfResidence": "CO",
+      "email": "laury_lesch58@example.com",
+      "phone": "+16793122909",
+      "address": {
+        "street": "7755 Germaine Track",
+        "city": "North Arlenefort",
+        "postalCode": "54139-7508",
+        "country": "CO"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 10668,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "L6H72FNFE",
+        "issueDate": "2024-03-28",
+        "expiryDate": "2034-03-28"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00107",
+      "fullName": "Agustina Prosacco",
+      "dateOfBirth": "1959-08-20",
+      "nationality": "ES",
+      "countryOfResidence": "ES",
+      "email": "agustina_prosacco@example.com",
+      "phone": "+13254189535",
+      "address": {
+        "street": "47283 Bridie Squares",
+        "city": "Fort Vernerhaven",
+        "postalCode": "66997",
+        "country": "ES"
+      },
+      "occupation": "Accountant",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 13019,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "SUUZDLJK2",
+        "issueDate": "2020-03-19",
+        "expiryDate": "2030-03-19"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00108",
+      "fullName": "Aidan Swift",
+      "dateOfBirth": "1998-10-13",
+      "nationality": "MX",
+      "countryOfResidence": "MX",
+      "email": "aidan.swift34@example.com",
+      "phone": "+18067680157",
+      "address": {
+        "street": "102 Grange Close",
+        "city": "Cheyenne",
+        "postalCode": "33842-1139",
+        "country": "MX"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 6900,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "DV0M9AGZ9",
+        "issueDate": "2018-06-08",
+        "expiryDate": "2028-06-08"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00109",
+      "fullName": "Doris Hackett",
+      "dateOfBirth": "1980-12-09",
+      "nationality": "MX",
+      "countryOfResidence": "MX",
+      "email": "doris.hackett@example.com",
+      "phone": "+19378628185",
+      "address": {
+        "street": "45549 Forest Avenue",
+        "city": "West Mayworth",
+        "postalCode": "41227-8556",
+        "country": "MX"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 13521,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "B46NDYQU1",
+        "issueDate": "2019-01-22",
+        "expiryDate": "2029-01-22"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00110",
+      "fullName": "Pete McKenzie",
+      "dateOfBirth": "1990-08-12",
+      "nationality": "US",
+      "countryOfResidence": "US",
+      "email": "pete.mckenzie51@example.com",
+      "phone": "+13008358051",
+      "address": {
+        "street": "545 Nelson Road",
+        "city": "Krajcikstead",
+        "postalCode": "98260",
+        "country": "US"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 13473,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "A3MS0ZE0T",
+        "issueDate": "2023-03-05",
+        "expiryDate": "2033-03-05"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00111",
+      "fullName": "Dillon Prosacco",
+      "dateOfBirth": "1981-12-13",
+      "nationality": "US",
+      "countryOfResidence": "US",
+      "email": "dillon_prosacco@example.com",
+      "phone": "+17609551472",
+      "address": {
+        "street": "3907 Jacobs Forge",
+        "city": "South Keara",
+        "postalCode": "60604-3793",
+        "country": "US"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 7288,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "LEMMU6XAD",
+        "issueDate": "2023-11-05",
+        "expiryDate": "2033-11-05"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00112",
+      "fullName": "Casper Jacobson",
+      "dateOfBirth": "1998-01-27",
+      "nationality": "ES",
+      "countryOfResidence": "ES",
+      "email": "casper.jacobson2@example.com",
+      "phone": "+12553404818",
+      "address": {
+        "street": "59188 Deon Forges",
+        "city": "Judahport",
+        "postalCode": "47040",
+        "country": "ES"
+      },
+      "occupation": "Teacher",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 14448,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "V7XCBYET9",
+        "issueDate": "2021-07-30",
+        "expiryDate": "2031-07-30"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00113",
+      "fullName": "Rafaela Hermiston-Welch",
+      "dateOfBirth": "1998-12-10",
+      "nationality": "ZA",
+      "countryOfResidence": "ZA",
+      "email": "rafaela.hermiston-welch@example.com",
+      "phone": "+15047178623",
+      "address": {
+        "street": "63096 Lake Avenue",
+        "city": "Buena Park",
+        "postalCode": "05468-6286",
+        "country": "ZA"
+      },
+      "occupation": "Electrician",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 11176,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "1MN1BLS2U",
+        "issueDate": "2021-06-24",
+        "expiryDate": "2031-06-24"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00114",
+      "fullName": "Carolanne Fay",
+      "dateOfBirth": "2007-07-18",
+      "nationality": "ES",
+      "countryOfResidence": "ES",
+      "email": "carolanne.fay@example.com",
+      "phone": "+16942454468",
+      "address": {
+        "street": "299 Main Street E",
+        "city": "South Rowlandtown",
+        "postalCode": "01151",
+        "country": "ES"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 6777,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "VZKK8N97P",
+        "issueDate": "2024-02-15",
+        "expiryDate": "2034-02-15"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00115",
+      "fullName": "Camille Heathcote",
+      "dateOfBirth": "1958-12-28",
+      "nationality": "US",
+      "countryOfResidence": "US",
+      "email": "camille.heathcote@example.com",
+      "phone": "+18968430748",
+      "address": {
+        "street": "94968 Watery Lane",
+        "city": "Aufderharworth",
+        "postalCode": "88391",
+        "country": "US"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 593,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "4PHNQEZ6C",
+        "issueDate": "2020-07-03",
+        "expiryDate": "2030-07-03"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00116",
+      "fullName": "Braxton Bergnaum",
+      "dateOfBirth": "1976-11-04",
+      "nationality": "ES",
+      "countryOfResidence": "ES",
+      "email": "braxton_bergnaum@example.com",
+      "phone": "+17018770411",
+      "address": {
+        "street": "4588 Trudie Ports",
+        "city": "Lake Havasu City",
+        "postalCode": "80917",
+        "country": "ES"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 1683,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "4CNZ937D4",
+        "issueDate": "2024-03-04",
+        "expiryDate": "2034-03-04"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00117",
+      "fullName": "Christopher Kemmer",
+      "dateOfBirth": "1952-12-29",
+      "nationality": "ZA",
+      "countryOfResidence": "ZA",
+      "email": "christopher_kemmer40@example.com",
+      "phone": "+14118444468",
+      "address": {
+        "street": "708 Madge Corner",
+        "city": "Lake Tylerchester",
+        "postalCode": "17795",
+        "country": "ZA"
+      },
+      "occupation": "Graphic Designer",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 3464,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "K9Z8HJ2JA",
+        "issueDate": "2019-07-19",
+        "expiryDate": "2029-07-19"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00118",
+      "fullName": "Carrie Lynch-Crona",
+      "dateOfBirth": "1976-04-01",
+      "nationality": "DE",
+      "countryOfResidence": "DE",
+      "email": "carrie.lynch-crona@example.com",
+      "phone": "+15244306763",
+      "address": {
+        "street": "52751 Keven Fords",
+        "city": "Faheyport",
+        "postalCode": "96819-7154",
+        "country": "DE"
+      },
+      "occupation": "Graphic Designer",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 12057,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "Q6MRPXSII",
+        "issueDate": "2026-03-15",
+        "expiryDate": "2036-03-15"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00119",
+      "fullName": "Desmond Kutch",
+      "dateOfBirth": "1956-11-14",
+      "nationality": "CA",
+      "countryOfResidence": "CA",
+      "email": "desmond_kutch94@example.com",
+      "phone": "+13019004490",
+      "address": {
+        "street": "87103 Balistreri Flats",
+        "city": "Hahnhaven",
+        "postalCode": "12366-7135",
+        "country": "CA"
+      },
+      "occupation": "Electrician",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 13425,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "WR2C4SLRI",
+        "issueDate": "2025-03-05",
+        "expiryDate": "2035-03-05"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00120",
+      "fullName": "Korey Rodriguez",
+      "dateOfBirth": "1983-11-12",
+      "nationality": "AU",
+      "countryOfResidence": "AU",
+      "email": "korey_rodriguez@example.com",
+      "phone": "+17238563313",
+      "address": {
+        "street": "417 Hudson Station",
+        "city": "Lockmanchester",
+        "postalCode": "44411",
+        "country": "AU"
+      },
+      "occupation": "Graphic Designer",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 772,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "NQ0P5JKYA",
+        "issueDate": "2023-04-07",
+        "expiryDate": "2033-04-07"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00121",
+      "fullName": "Laron Abernathy",
+      "dateOfBirth": "1987-05-14",
+      "nationality": "GB",
+      "countryOfResidence": "GB",
+      "email": "laron.abernathy54@example.com",
+      "phone": "+16394593750",
+      "address": {
+        "street": "951 Pine Grove",
+        "city": "Port Brookeside",
+        "postalCode": "44454",
+        "country": "GB"
+      },
+      "occupation": "Electrician",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 6102,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "GW6OUHPPY",
+        "issueDate": "2023-05-31",
+        "expiryDate": "2033-05-31"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00122",
+      "fullName": "Connie Lueilwitz",
+      "dateOfBirth": "1983-10-15",
+      "nationality": "CA",
+      "countryOfResidence": "CA",
+      "email": "connie.lueilwitz@example.com",
+      "phone": "+12254154212",
+      "address": {
+        "street": "550 White Drives",
+        "city": "Lake Bobbie",
+        "postalCode": "22365-9674",
+        "country": "CA"
+      },
+      "occupation": "Retail Manager",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 4941,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "B70AF9S22",
+        "issueDate": "2018-04-15",
+        "expiryDate": "2028-04-15"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00123",
+      "fullName": "Ahmad Langworth",
+      "dateOfBirth": "1950-01-04",
+      "nationality": "DE",
+      "countryOfResidence": "DE",
+      "email": "ahmad.langworth52@example.com",
+      "phone": "+12146771977",
+      "address": {
+        "street": "2615 Maurine Pike",
+        "city": "Shawnee",
+        "postalCode": "03930",
+        "country": "DE"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 2828,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "AW9VBNAP2",
+        "issueDate": "2023-04-22",
+        "expiryDate": "2033-04-22"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00124",
+      "fullName": "Elwin Glover",
+      "dateOfBirth": "1949-11-19",
+      "nationality": "GB",
+      "countryOfResidence": "GB",
+      "email": "elwin_glover68@example.com",
+      "phone": "+13267468517",
+      "address": {
+        "street": "80876 Heller Neck",
+        "city": "Chaunceyville",
+        "postalCode": "54557",
+        "country": "GB"
+      },
+      "occupation": "Accountant",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 8499,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "5JRP9J3AB",
+        "issueDate": "2023-10-17",
+        "expiryDate": "2033-10-17"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00125",
+      "fullName": "June Emmerich",
+      "dateOfBirth": "1975-04-07",
+      "nationality": "MX",
+      "countryOfResidence": "MX",
+      "email": "june_emmerich96@example.com",
+      "phone": "+19972587531",
+      "address": {
+        "street": "3079 Winifred Union",
+        "city": "Grand Junction",
+        "postalCode": "78743",
+        "country": "MX"
+      },
+      "occupation": "Accountant",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 5553,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "ZIU0JNTRZ",
+        "issueDate": "2024-03-23",
+        "expiryDate": "2034-03-23"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00126",
+      "fullName": "Sammie Klein",
+      "dateOfBirth": "2002-03-04",
+      "nationality": "DE",
+      "countryOfResidence": "DE",
+      "email": "sammie_klein29@example.com",
+      "phone": "+19105043223",
+      "address": {
+        "street": "382 Jayne Skyway",
+        "city": "Kassulkefield",
+        "postalCode": "96495",
+        "country": "DE"
+      },
+      "occupation": "Teacher",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 11141,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "H9AXKF2YA",
+        "issueDate": "2024-01-31",
+        "expiryDate": "2034-01-31"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00127",
+      "fullName": "Sigurd Daugherty",
+      "dateOfBirth": "1968-08-15",
+      "nationality": "DE",
+      "countryOfResidence": "DE",
+      "email": "sigurd.daugherty@example.com",
+      "phone": "+12582679290",
+      "address": {
+        "street": "210 Kingsway",
+        "city": "Klockoside",
+        "postalCode": "31942",
+        "country": "DE"
+      },
+      "occupation": "Retail Manager",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 10885,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "JWK37PVSJ",
+        "issueDate": "2023-04-14",
+        "expiryDate": "2033-04-14"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00128",
+      "fullName": "Henriette Howe",
+      "dateOfBirth": "1990-05-24",
+      "nationality": "IR",
+      "countryOfResidence": "IR",
+      "email": "henriette_howe45@example.com",
+      "phone": "+19932424617",
+      "address": {
+        "street": "17088 Laburnum Grove",
+        "city": "Stiedemannfurt",
+        "postalCode": "05541-9070",
+        "country": "IR"
+      },
+      "occupation": "Electrician",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 4566,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "EQEKXJC8X",
+        "issueDate": "2024-05-31",
+        "expiryDate": "2034-05-31"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00129",
+      "fullName": "Rhea Kiehn",
+      "dateOfBirth": "1977-10-03",
+      "nationality": "CO",
+      "countryOfResidence": "CO",
+      "email": "rhea_kiehn2@example.com",
+      "phone": "+12669707690",
+      "address": {
+        "street": "7298 Richmond Road",
+        "city": "Gorczanyboro",
+        "postalCode": "33689",
+        "country": "CO"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 12697,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "E5EWET7CS",
+        "issueDate": "2024-03-12",
+        "expiryDate": "2034-03-12"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00130",
+      "fullName": "Destini Fay",
+      "dateOfBirth": "1986-10-25",
+      "nationality": "AU",
+      "countryOfResidence": "AU",
+      "email": "destini.fay@example.com",
+      "phone": "+19187219888",
+      "address": {
+        "street": "75010 Aubree Locks",
+        "city": "East Jaqueline",
+        "postalCode": "73829",
+        "country": "AU"
+      },
+      "occupation": "Graphic Designer",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 7515,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "P1YN7XYKZ",
+        "issueDate": "2023-07-06",
+        "expiryDate": "2033-07-06"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00131",
+      "fullName": "Vladimir Wilderman",
+      "dateOfBirth": "1999-08-29",
+      "nationality": "MX",
+      "countryOfResidence": "MX",
+      "email": "vladimir_wilderman@example.com",
+      "phone": "+18453714101",
+      "address": {
+        "street": "4042 Highfield Road",
+        "city": "Gilesport",
+        "postalCode": "94516-0785",
+        "country": "MX"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 4942,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "6PR7VO5O7",
+        "issueDate": "2025-08-17",
+        "expiryDate": "2035-08-17"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00132",
+      "fullName": "Berniece Walker",
+      "dateOfBirth": "1990-06-08",
+      "nationality": "ES",
+      "countryOfResidence": "ES",
+      "email": "berniece.walker@example.com",
+      "phone": "+18964867744",
+      "address": {
+        "street": "5706 S 4th Street",
+        "city": "Honolulu",
+        "postalCode": "41773",
+        "country": "ES"
+      },
+      "occupation": "Retired",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 3938,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "BNHSO929J",
+        "issueDate": "2018-08-14",
+        "expiryDate": "2028-08-14"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00133",
+      "fullName": "Triston Beatty",
+      "dateOfBirth": "1952-01-01",
+      "nationality": "JP",
+      "countryOfResidence": "JP",
+      "email": "triston.beatty@example.com",
+      "phone": "+16894167073",
+      "address": {
+        "street": "4644 Cronin Union",
+        "city": "Detroit",
+        "postalCode": "52525-0035",
+        "country": "JP"
+      },
+      "occupation": "Graphic Designer",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 13794,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "VK69RVHQF",
+        "issueDate": "2020-07-15",
+        "expiryDate": "2030-07-15"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00134",
+      "fullName": "Fred Lubowitz",
+      "dateOfBirth": "1976-09-10",
+      "nationality": "NG",
+      "countryOfResidence": "NG",
+      "email": "fred_lubowitz77@example.com",
+      "phone": "+14709109651",
+      "address": {
+        "street": "922 E Cedar Street",
+        "city": "Morissettefurt",
+        "postalCode": "83106-1346",
+        "country": "NG"
+      },
+      "occupation": "Electrician",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 11859,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "H5A1JZR7J",
+        "issueDate": "2026-03-30",
+        "expiryDate": "2036-03-30"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00135",
+      "fullName": "Paula Brakus",
+      "dateOfBirth": "1986-05-01",
+      "nationality": "JP",
+      "countryOfResidence": "JP",
+      "email": "paula.brakus4@example.com",
+      "phone": "+16968777691",
+      "address": {
+        "street": "8246 N 5th Street",
+        "city": "Clotildeborough",
+        "postalCode": "32788",
+        "country": "JP"
+      },
+      "occupation": "Electrician",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 2350,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "DZCGAP1FS",
+        "issueDate": "2018-05-17",
+        "expiryDate": "2028-05-17"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00136",
+      "fullName": "Darren Parisian",
+      "dateOfBirth": "1981-05-08",
+      "nationality": "GB",
+      "countryOfResidence": "GB",
+      "email": "darren.parisian12@example.com",
+      "phone": "+16485250504",
+      "address": {
+        "street": "2483 Carmela Stream",
+        "city": "West Walkercester",
+        "postalCode": "68619-9815",
+        "country": "GB"
+      },
+      "occupation": "Retail Manager",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 4852,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "58KEHKQC8",
+        "issueDate": "2022-01-27",
+        "expiryDate": "2032-01-27"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00137",
+      "fullName": "Koby Purdy",
+      "dateOfBirth": "1963-11-09",
+      "nationality": "CO",
+      "countryOfResidence": "CO",
+      "email": "koby.purdy72@example.com",
+      "phone": "+18343179932",
+      "address": {
+        "street": "3989 The Paddock",
+        "city": "Mentor",
+        "postalCode": "14101",
+        "country": "CO"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 12622,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "VWOR1F2RI",
+        "issueDate": "2023-04-04",
+        "expiryDate": "2033-04-04"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00138",
+      "fullName": "Camille Ebert",
+      "dateOfBirth": "1980-01-22",
+      "nationality": "CO",
+      "countryOfResidence": "CO",
+      "email": "camille_ebert@example.com",
+      "phone": "+14326182536",
+      "address": {
+        "street": "2461 School Lane",
+        "city": "Fort Mae",
+        "postalCode": "15405-2461",
+        "country": "CO"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 14306,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "B1AH9AQM7",
+        "issueDate": "2020-09-20",
+        "expiryDate": "2030-09-20"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00139",
+      "fullName": "Syble Wuckert",
+      "dateOfBirth": "1974-05-16",
+      "nationality": "MX",
+      "countryOfResidence": "MX",
+      "email": "syble_wuckert15@example.com",
+      "phone": "+13607474809",
+      "address": {
+        "street": "176 Center Street",
+        "city": "Jaymeberg",
+        "postalCode": "64297",
+        "country": "MX"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 14348,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "22KMYJHJL",
+        "issueDate": "2022-07-03",
+        "expiryDate": "2032-07-03"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00140",
+      "fullName": "Marina VonRueden",
+      "dateOfBirth": "1973-07-27",
+      "nationality": "JP",
+      "countryOfResidence": "JP",
+      "email": "marina_vonrueden@example.com",
+      "phone": "+16282832331",
+      "address": {
+        "street": "525 Yasmeen Trace",
+        "city": "Darwinport",
+        "postalCode": "30519",
+        "country": "JP"
+      },
+      "occupation": "Retail Manager",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 11935,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "KEW9YQ2FY",
+        "issueDate": "2020-04-21",
+        "expiryDate": "2030-04-21"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00141",
+      "fullName": "Vinnie Conn",
+      "dateOfBirth": "2002-09-19",
+      "nationality": "JP",
+      "countryOfResidence": "JP",
+      "email": "vinnie_conn95@example.com",
+      "phone": "+17803547249",
+      "address": {
+        "street": "7153 Katelyn Mountain",
+        "city": "Ames",
+        "postalCode": "31381-6430",
+        "country": "JP"
+      },
+      "occupation": "Electrician",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 3171,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "78TBOON49",
+        "issueDate": "2026-05-14",
+        "expiryDate": "2036-05-14"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00142",
+      "fullName": "Raquel Mayert-Champlin",
+      "dateOfBirth": "1949-02-19",
+      "nationality": "JP",
+      "countryOfResidence": "JP",
+      "email": "raquel_mayert-champlin20@example.com",
+      "phone": "+18733049815",
+      "address": {
+        "street": "21691 Old Lane",
+        "city": "New Garrick",
+        "postalCode": "39343",
+        "country": "JP"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 11419,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "T0XHL2G0K",
+        "issueDate": "2018-06-21",
+        "expiryDate": "2028-06-21"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00143",
+      "fullName": "Teagan Bednar",
+      "dateOfBirth": "1984-05-20",
+      "nationality": "CO",
+      "countryOfResidence": "CO",
+      "email": "teagan.bednar@example.com",
+      "phone": "+12997949836",
+      "address": {
+        "street": "447 Isabel Curve",
+        "city": "East Lianahaven",
+        "postalCode": "15089",
+        "country": "CO"
+      },
+      "occupation": "Accountant",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 11621,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "WG3VHIG4H",
+        "issueDate": "2024-07-11",
+        "expiryDate": "2034-07-11"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00144",
+      "fullName": "Kendra Carter",
+      "dateOfBirth": "2004-09-20",
+      "nationality": "AU",
+      "countryOfResidence": "AU",
+      "email": "kendra_carter17@example.com",
+      "phone": "+17107635497",
+      "address": {
+        "street": "87263 Gregoria Mountain",
+        "city": "Chelsiestad",
+        "postalCode": "55228-1182",
+        "country": "AU"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 6749,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "EAQOH7PGH",
+        "issueDate": "2025-04-19",
+        "expiryDate": "2035-04-19"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00145",
+      "fullName": "Grace Rau",
+      "dateOfBirth": "1979-08-25",
+      "nationality": "FR",
+      "countryOfResidence": "FR",
+      "email": "grace_rau@example.com",
+      "phone": "+18238310544",
+      "address": {
+        "street": "2511 The Ridings",
+        "city": "New Dorothea",
+        "postalCode": "03903-6544",
+        "country": "FR"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 8892,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "O52ZY07MF",
+        "issueDate": "2020-06-18",
+        "expiryDate": "2030-06-18"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00146",
+      "fullName": "Christop McCullough",
+      "dateOfBirth": "1983-05-20",
+      "nationality": "DE",
+      "countryOfResidence": "DE",
+      "email": "christop_mccullough@example.com",
+      "phone": "+12682323443",
+      "address": {
+        "street": "4667 Murray Forge",
+        "city": "Robertsborough",
+        "postalCode": "84834-0394",
+        "country": "DE"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 14787,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "XYK3O9ZLY",
+        "issueDate": "2020-11-12",
+        "expiryDate": "2030-11-12"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00147",
+      "fullName": "Ludwig Schimmel",
+      "dateOfBirth": "1957-11-11",
+      "nationality": "DE",
+      "countryOfResidence": "DE",
+      "email": "ludwig.schimmel49@example.com",
+      "phone": "+16932455658",
+      "address": {
+        "street": "3538 Mosciski Walk",
+        "city": "Glendale",
+        "postalCode": "83380-5669",
+        "country": "DE"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 1758,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "JNRQ6RSPJ",
+        "issueDate": "2021-01-15",
+        "expiryDate": "2031-01-15"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00148",
+      "fullName": "Taryn Zboncak",
+      "dateOfBirth": "1965-07-20",
+      "nationality": "FR",
+      "countryOfResidence": "FR",
+      "email": "taryn.zboncak14@example.com",
+      "phone": "+18138780306",
+      "address": {
+        "street": "1379 Lambert Mews",
+        "city": "Ernsermouth",
+        "postalCode": "59742",
+        "country": "FR"
+      },
+      "occupation": "Retired",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 7627,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "FVYZQ40OQ",
+        "issueDate": "2021-07-15",
+        "expiryDate": "2031-07-15"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00149",
+      "fullName": "Ofelia Treutel",
+      "dateOfBirth": "1951-07-03",
+      "nationality": "AE",
+      "countryOfResidence": "AE",
+      "email": "ofelia_treutel@example.com",
+      "phone": "+13038415437",
+      "address": {
+        "street": "37198 Railroad Avenue",
+        "city": "Fort Birdie",
+        "postalCode": "28001",
+        "country": "AE"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 9422,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "6YSH0A5W7",
+        "issueDate": "2026-05-01",
+        "expiryDate": "2036-05-01"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00150",
+      "fullName": "Geoffrey Bartell",
+      "dateOfBirth": "1971-11-02",
+      "nationality": "DE",
+      "countryOfResidence": "DE",
+      "email": "geoffrey_bartell@example.com",
+      "phone": "+19198072349",
+      "address": {
+        "street": "1569 Bethel Mountains",
+        "city": "South Diamond",
+        "postalCode": "56013-2983",
+        "country": "DE"
+      },
+      "occupation": "Graphic Designer",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 14431,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "UEBZ9CPN0",
+        "issueDate": "2025-07-29",
+        "expiryDate": "2035-07-29"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00151",
+      "fullName": "Torey Herman",
+      "dateOfBirth": "1974-12-25",
+      "nationality": "DE",
+      "countryOfResidence": "DE",
+      "email": "torey_herman91@example.com",
+      "phone": "+15924385281",
+      "address": {
+        "street": "5861 Zion Orchard",
+        "city": "Novato",
+        "postalCode": "06173",
+        "country": "DE"
+      },
+      "occupation": "Accountant",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 2172,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "MXQNI5SGT",
+        "issueDate": "2023-07-31",
+        "expiryDate": "2033-07-31"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00152",
+      "fullName": "Wyman Carter",
+      "dateOfBirth": "1971-05-25",
+      "nationality": "CA",
+      "countryOfResidence": "CA",
+      "email": "wyman.carter56@example.com",
+      "phone": "+13316483922",
+      "address": {
+        "street": "39333 Diego Cliff",
+        "city": "Lake Garth",
+        "postalCode": "55998",
+        "country": "CA"
+      },
+      "occupation": "Electrician",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 6633,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "7Q3NO41DP",
+        "issueDate": "2024-04-05",
+        "expiryDate": "2034-04-05"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00153",
+      "fullName": "Jeanie Nitzsche",
+      "dateOfBirth": "1996-12-26",
+      "nationality": "IR",
+      "countryOfResidence": "IR",
+      "email": "jeanie.nitzsche67@example.com",
+      "phone": "+19284333328",
+      "address": {
+        "street": "3792 Giuseppe Motorway",
+        "city": "Chynamouth",
+        "postalCode": "84411",
+        "country": "IR"
+      },
+      "occupation": "Retired",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 11426,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "67M0B1UQ4",
+        "issueDate": "2021-11-28",
+        "expiryDate": "2031-11-28"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00154",
+      "fullName": "Melvina Kerluke",
+      "dateOfBirth": "1971-11-19",
+      "nationality": "IR",
+      "countryOfResidence": "IR",
+      "email": "melvina.kerluke19@example.com",
+      "phone": "+14319015936",
+      "address": {
+        "street": "77624 Westgate",
+        "city": "Goodwinstad",
+        "postalCode": "82121-5689",
+        "country": "IR"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 8555,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "LC8Y5EZJA",
+        "issueDate": "2023-04-09",
+        "expiryDate": "2033-04-09"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00155",
+      "fullName": "Sylvan Huels",
+      "dateOfBirth": "1989-06-24",
+      "nationality": "GB",
+      "countryOfResidence": "GB",
+      "email": "sylvan.huels58@example.com",
+      "phone": "+13313797362",
+      "address": {
+        "street": "378 Skiles Fields",
+        "city": "Lillianafort",
+        "postalCode": "44023",
+        "country": "GB"
+      },
+      "occupation": "Electrician",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 13102,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "T6OFK5UOH",
+        "issueDate": "2020-07-07",
+        "expiryDate": "2030-07-07"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00156",
+      "fullName": "Jett Dibbert",
+      "dateOfBirth": "1979-04-02",
+      "nationality": "US",
+      "countryOfResidence": "US",
+      "email": "jett.dibbert37@example.com",
+      "phone": "+14766019885",
+      "address": {
+        "street": "55917 Velva Avenue",
+        "city": "Creminberg",
+        "postalCode": "17904",
+        "country": "US"
+      },
+      "occupation": "Electrician",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 6831,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "9OZJ58G30",
+        "issueDate": "2023-01-12",
+        "expiryDate": "2033-01-12"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00157",
+      "fullName": "Harrison Marks",
+      "dateOfBirth": "1997-05-24",
+      "nationality": "MX",
+      "countryOfResidence": "MX",
+      "email": "harrison_marks63@example.com",
+      "phone": "+17312214733",
+      "address": {
+        "street": "62925 Eleonore Vista",
+        "city": "Boehmville",
+        "postalCode": "47897-1721",
+        "country": "MX"
+      },
+      "occupation": "Accountant",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 8477,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "WWYGQRGT9",
+        "issueDate": "2025-03-27",
+        "expiryDate": "2035-03-27"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00158",
+      "fullName": "Destiny Dickens",
+      "dateOfBirth": "1991-03-09",
+      "nationality": "JP",
+      "countryOfResidence": "JP",
+      "email": "destiny.dickens@example.com",
+      "phone": "+17013486314",
+      "address": {
+        "street": "35787 Bernhard Light",
+        "city": "New Arnaldo",
+        "postalCode": "10619",
+        "country": "JP"
+      },
+      "occupation": "Retail Manager",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 3477,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "D7W6TLWIX",
+        "issueDate": "2024-09-08",
+        "expiryDate": "2034-09-08"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00159",
+      "fullName": "Donna Kassulke",
+      "dateOfBirth": "1952-09-29",
+      "nationality": "GB",
+      "countryOfResidence": "GB",
+      "email": "donna.kassulke@example.com",
+      "phone": "+19762978860",
+      "address": {
+        "street": "87535 Macie Union",
+        "city": "Fort Bridgettemouth",
+        "postalCode": "37922",
+        "country": "GB"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 11580,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "GFX2QL9HV",
+        "issueDate": "2021-04-08",
+        "expiryDate": "2031-04-08"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00160",
+      "fullName": "Dallas Koepp",
+      "dateOfBirth": "1989-01-12",
+      "nationality": "MX",
+      "countryOfResidence": "MX",
+      "email": "dallas_koepp@example.com",
+      "phone": "+16532186909",
+      "address": {
+        "street": "282 Manley Run",
+        "city": "Berkeley",
+        "postalCode": "66020-2566",
+        "country": "MX"
+      },
+      "occupation": "Retail Manager",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 5925,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "2ZUO6JD6X",
+        "issueDate": "2020-03-19",
+        "expiryDate": "2030-03-19"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00161",
+      "fullName": "Rosie Nader",
+      "dateOfBirth": "1993-11-25",
+      "nationality": "FR",
+      "countryOfResidence": "FR",
+      "email": "rosie.nader@example.com",
+      "phone": "+15362862717",
+      "address": {
+        "street": "96955 Camila Field",
+        "city": "North Merlinstad",
+        "postalCode": "12411-2563",
+        "country": "FR"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 13687,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "ER0DAJ2EC",
+        "issueDate": "2023-02-16",
+        "expiryDate": "2033-02-16"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00162",
+      "fullName": "Lamont Kirlin",
+      "dateOfBirth": "1975-09-20",
+      "nationality": "VN",
+      "countryOfResidence": "VN",
+      "email": "lamont.kirlin@example.com",
+      "phone": "+15319572580",
+      "address": {
+        "street": "497 Cherry Close",
+        "city": "Lake Mellie",
+        "postalCode": "57588",
+        "country": "VN"
+      },
+      "occupation": "Graphic Designer",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 9092,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "T34LPUXBJ",
+        "issueDate": "2026-05-29",
+        "expiryDate": "2036-05-29"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00163",
+      "fullName": "Mia Kertzmann",
+      "dateOfBirth": "1972-04-16",
+      "nationality": "AE",
+      "countryOfResidence": "AE",
+      "email": "mia.kertzmann@example.com",
+      "phone": "+19569041180",
+      "address": {
+        "street": "4904 Kira Forks",
+        "city": "South Moises",
+        "postalCode": "18620-7758",
+        "country": "AE"
+      },
+      "occupation": "Graphic Designer",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 9296,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "GZ5TJER2J",
+        "issueDate": "2026-06-13",
+        "expiryDate": "2036-06-13"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00164",
+      "fullName": "Tad Mertz",
+      "dateOfBirth": "1965-12-18",
+      "nationality": "AU",
+      "countryOfResidence": "AU",
+      "email": "tad.mertz27@example.com",
+      "phone": "+15718256553",
+      "address": {
+        "street": "93199 Seamus Square",
+        "city": "Casimirstead",
+        "postalCode": "10028-4149",
+        "country": "AU"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 11956,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "2D3C6N7J6",
+        "issueDate": "2019-04-27",
+        "expiryDate": "2029-04-27"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00165",
+      "fullName": "Johnathon Dickens",
+      "dateOfBirth": "1955-01-07",
+      "nationality": "NG",
+      "countryOfResidence": "NG",
+      "email": "johnathon_dickens@example.com",
+      "phone": "+13323067681",
+      "address": {
+        "street": "90961 D'Amore Branch",
+        "city": "New Jaylanview",
+        "postalCode": "91455",
+        "country": "NG"
+      },
+      "occupation": "Retired",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 7563,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "3MI60WJTI",
+        "issueDate": "2019-12-14",
+        "expiryDate": "2029-12-14"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00166",
+      "fullName": "Zoey Lynch",
+      "dateOfBirth": "1949-06-14",
+      "nationality": "GB",
+      "countryOfResidence": "GB",
+      "email": "zoey_lynch@example.com",
+      "phone": "+17235361162",
+      "address": {
+        "street": "421 Wood Street",
+        "city": "Port Edaborough",
+        "postalCode": "59236",
+        "country": "GB"
+      },
+      "occupation": "Teacher",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 3254,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "SRW9LQG5B",
+        "issueDate": "2019-01-03",
+        "expiryDate": "2029-01-03"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00167",
+      "fullName": "Stefanie Roberts",
+      "dateOfBirth": "1970-08-15",
+      "nationality": "US",
+      "countryOfResidence": "US",
+      "email": "stefanie.roberts@example.com",
+      "phone": "+14078277466",
+      "address": {
+        "street": "76971 Grady Forge",
+        "city": "Hodkiewiczfort",
+        "postalCode": "95640-8808",
+        "country": "US"
+      },
+      "occupation": "Retired",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 12516,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "NY5D48XX8",
+        "issueDate": "2022-05-19",
+        "expiryDate": "2032-05-19"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00168",
+      "fullName": "Casimer Kemmer",
+      "dateOfBirth": "1964-06-20",
+      "nationality": "CO",
+      "countryOfResidence": "CO",
+      "email": "casimer_kemmer29@example.com",
+      "phone": "+14228958694",
+      "address": {
+        "street": "201 Cecilia Loop",
+        "city": "New Fabiantown",
+        "postalCode": "53941",
+        "country": "CO"
+      },
+      "occupation": "Teacher",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 3928,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "HI0J8PV7H",
+        "issueDate": "2023-04-27",
+        "expiryDate": "2033-04-27"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00169",
+      "fullName": "Elfrieda Johns",
+      "dateOfBirth": "1968-10-19",
+      "nationality": "AU",
+      "countryOfResidence": "AU",
+      "email": "elfrieda.johns86@example.com",
+      "phone": "+12626056441",
+      "address": {
+        "street": "80666 Vine Street",
+        "city": "Ledacester",
+        "postalCode": "26661",
+        "country": "AU"
+      },
+      "occupation": "Electrician",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 8020,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "VP8MHW39O",
+        "issueDate": "2020-12-13",
+        "expiryDate": "2030-12-13"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00170",
+      "fullName": "Orville Roberts",
+      "dateOfBirth": "1988-08-27",
+      "nationality": "IR",
+      "countryOfResidence": "IR",
+      "email": "orville.roberts31@example.com",
+      "phone": "+15048027448",
+      "address": {
+        "street": "2127 Moore Glens",
+        "city": "Fort Edmundton",
+        "postalCode": "03338",
+        "country": "IR"
+      },
+      "occupation": "Retired",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 6698,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "FLVH3I0HK",
+        "issueDate": "2026-02-03",
+        "expiryDate": "2036-02-03"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00171",
+      "fullName": "Myah Jakubowski",
+      "dateOfBirth": "1967-10-09",
+      "nationality": "CO",
+      "countryOfResidence": "CO",
+      "email": "myah_jakubowski@example.com",
+      "phone": "+16008580227",
+      "address": {
+        "street": "84731 Garden Close",
+        "city": "Kihnville",
+        "postalCode": "10000",
+        "country": "CO"
+      },
+      "occupation": "Retail Manager",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 13427,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "Q7OZYA36A",
+        "issueDate": "2021-06-01",
+        "expiryDate": "2031-06-01"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00172",
+      "fullName": "Fanny Goyette",
+      "dateOfBirth": "1979-04-10",
+      "nationality": "MX",
+      "countryOfResidence": "MX",
+      "email": "fanny_goyette@example.com",
+      "phone": "+12143254743",
+      "address": {
+        "street": "8960 Ebba Knoll",
+        "city": "McCulloughfort",
+        "postalCode": "24655",
+        "country": "MX"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 2944,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "7IOF4XCO6",
+        "issueDate": "2019-07-04",
+        "expiryDate": "2029-07-04"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00173",
+      "fullName": "Maude Wuckert",
+      "dateOfBirth": "1999-11-25",
+      "nationality": "US",
+      "countryOfResidence": "US",
+      "email": "maude.wuckert@example.com",
+      "phone": "+14572801758",
+      "address": {
+        "street": "8828 Von Lights",
+        "city": "Lake Katlynnville",
+        "postalCode": "85448-7903",
+        "country": "US"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 5586,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "V8XNKHRL8",
+        "issueDate": "2023-10-13",
+        "expiryDate": "2033-10-13"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00174",
+      "fullName": "Deron O'Connell",
+      "dateOfBirth": "1956-06-07",
+      "nationality": "AU",
+      "countryOfResidence": "AU",
+      "email": "deron_oconnell@example.com",
+      "phone": "+15012110291",
+      "address": {
+        "street": "75065 Wilber Brook",
+        "city": "Ziemetown",
+        "postalCode": "98878-3533",
+        "country": "AU"
+      },
+      "occupation": "Retail Manager",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 2539,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "Y5UHTILSU",
+        "issueDate": "2021-12-29",
+        "expiryDate": "2031-12-29"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00175",
+      "fullName": "Nathanael Beahan-Greenholt",
+      "dateOfBirth": "1950-10-04",
+      "nationality": "JP",
+      "countryOfResidence": "JP",
+      "email": "nathanael.beahan-greenholt89@example.com",
+      "phone": "+16733639612",
+      "address": {
+        "street": "13226 Sibyl Drive",
+        "city": "Jamaalcester",
+        "postalCode": "98062-2794",
+        "country": "JP"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 11695,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "NRRU6BFLC",
+        "issueDate": "2018-06-21",
+        "expiryDate": "2028-06-21"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00176",
+      "fullName": "Travon Weimann-Schimmel",
+      "dateOfBirth": "1983-10-20",
+      "nationality": "MX",
+      "countryOfResidence": "MX",
+      "email": "travon.weimann-schimmel@example.com",
+      "phone": "+12493774350",
+      "address": {
+        "street": "766 3rd Street",
+        "city": "West Linwood",
+        "postalCode": "16265-5019",
+        "country": "MX"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 14511,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "SDX1B6THH",
+        "issueDate": "2018-02-25",
+        "expiryDate": "2028-02-25"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00177",
+      "fullName": "Llewellyn Lindgren",
+      "dateOfBirth": "1960-10-01",
+      "nationality": "AU",
+      "countryOfResidence": "AU",
+      "email": "llewellyn.lindgren@example.com",
+      "phone": "+17692486048",
+      "address": {
+        "street": "2437 E 1st Street",
+        "city": "West Susannaview",
+        "postalCode": "91741-7070",
+        "country": "AU"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 6748,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "0I4F93IXQ",
+        "issueDate": "2018-02-16",
+        "expiryDate": "2028-02-16"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00178",
+      "fullName": "Vivian Blick",
+      "dateOfBirth": "1960-09-07",
+      "nationality": "GB",
+      "countryOfResidence": "GB",
+      "email": "vivian_blick@example.com",
+      "phone": "+16559230074",
+      "address": {
+        "street": "63627 Forest Road",
+        "city": "New Emmachester",
+        "postalCode": "91545",
+        "country": "GB"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 14272,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "QWXWNEDLS",
+        "issueDate": "2019-03-11",
+        "expiryDate": "2029-03-11"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00179",
+      "fullName": "Hadley Schinner",
+      "dateOfBirth": "1951-06-13",
+      "nationality": "US",
+      "countryOfResidence": "US",
+      "email": "hadley_schinner@example.com",
+      "phone": "+16617564635",
+      "address": {
+        "street": "2845 Gottlieb Wells",
+        "city": "East Lavernaborough",
+        "postalCode": "80390-1338",
+        "country": "US"
+      },
+      "occupation": "Graphic Designer",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 3793,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "VFMRC4GN3",
+        "issueDate": "2024-09-24",
+        "expiryDate": "2034-09-24"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00180",
+      "fullName": "Alba Kemmer",
+      "dateOfBirth": "2000-06-13",
+      "nationality": "ES",
+      "countryOfResidence": "ES",
+      "email": "alba.kemmer@example.com",
+      "phone": "+12373832061",
+      "address": {
+        "street": "8905 Casper Pine",
+        "city": "Josuefort",
+        "postalCode": "08428-2741",
+        "country": "ES"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 1032,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "PA3X2N8HS",
+        "issueDate": "2025-06-27",
+        "expiryDate": "2035-06-27"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00181",
+      "fullName": "Margaretta Schultz",
+      "dateOfBirth": "1994-11-12",
+      "nationality": "JP",
+      "countryOfResidence": "JP",
+      "email": "margaretta_schultz@example.com",
+      "phone": "+15508365112",
+      "address": {
+        "street": "903 Henry Street",
+        "city": "Lake Santinoborough",
+        "postalCode": "59055",
+        "country": "JP"
+      },
+      "occupation": "Electrician",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 3153,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "EU1A6IPSP",
+        "issueDate": "2024-03-26",
+        "expiryDate": "2034-03-26"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00182",
+      "fullName": "Dandre Aufderhar",
+      "dateOfBirth": "1993-06-26",
+      "nationality": "GB",
+      "countryOfResidence": "GB",
+      "email": "dandre_aufderhar78@example.com",
+      "phone": "+17398669012",
+      "address": {
+        "street": "639 Pinfold Lane",
+        "city": "Langview",
+        "postalCode": "46106-2805",
+        "country": "GB"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 13043,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "LZF98A1Y8",
+        "issueDate": "2019-04-19",
+        "expiryDate": "2029-04-19"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00183",
+      "fullName": "Kasandra Stamm",
+      "dateOfBirth": "1990-08-15",
+      "nationality": "MX",
+      "countryOfResidence": "MX",
+      "email": "kasandra_stamm8@example.com",
+      "phone": "+15589003523",
+      "address": {
+        "street": "321 Flatley Expressway",
+        "city": "Fort Hazlebury",
+        "postalCode": "51830",
+        "country": "MX"
+      },
+      "occupation": "Accountant",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 12899,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "P7L911H40",
+        "issueDate": "2019-07-08",
+        "expiryDate": "2029-07-08"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00184",
+      "fullName": "Pierre Batz",
+      "dateOfBirth": "1987-10-28",
+      "nationality": "DE",
+      "countryOfResidence": "DE",
+      "email": "pierre.batz7@example.com",
+      "phone": "+16409805589",
+      "address": {
+        "street": "681 Miller Way",
+        "city": "Lake Romaine",
+        "postalCode": "09554-4485",
+        "country": "DE"
+      },
+      "occupation": "Accountant",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 8557,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "IPL27DYAR",
+        "issueDate": "2023-04-29",
+        "expiryDate": "2033-04-29"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00185",
+      "fullName": "Tyra Stracke",
+      "dateOfBirth": "1965-01-27",
+      "nationality": "MM",
+      "countryOfResidence": "MM",
+      "email": "tyra.stracke@example.com",
+      "phone": "+13714007713",
+      "address": {
+        "street": "892 Buster Rapids",
+        "city": "Lake Clementinebury",
+        "postalCode": "28181",
+        "country": "MM"
+      },
+      "occupation": "Graphic Designer",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 2329,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "CFRK8USZF",
+        "issueDate": "2022-08-24",
+        "expiryDate": "2032-08-24"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00186",
+      "fullName": "Macie Rempel",
+      "dateOfBirth": "1969-04-20",
+      "nationality": "ZA",
+      "countryOfResidence": "ZA",
+      "email": "macie.rempel@example.com",
+      "phone": "+17087899811",
+      "address": {
+        "street": "659 Lera Mountain",
+        "city": "Port Alexisfield",
+        "postalCode": "20090",
+        "country": "ZA"
+      },
+      "occupation": "Teacher",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 13681,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "AI2EEDSEW",
+        "issueDate": "2022-05-28",
+        "expiryDate": "2032-05-28"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00187",
+      "fullName": "Gordon Prohaska",
+      "dateOfBirth": "1961-08-18",
+      "nationality": "GB",
+      "countryOfResidence": "GB",
+      "email": "gordon_prohaska@example.com",
+      "phone": "+18906485396",
+      "address": {
+        "street": "5318 Orchard Road",
+        "city": "Valentinaland",
+        "postalCode": "33267",
+        "country": "GB"
+      },
+      "occupation": "Retired",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 10886,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "R6NPB7C6L",
+        "issueDate": "2018-07-24",
+        "expiryDate": "2028-07-24"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00188",
+      "fullName": "Cydney Hauck-Spinka",
+      "dateOfBirth": "1954-09-16",
+      "nationality": "ES",
+      "countryOfResidence": "ES",
+      "email": "cydney.hauck-spinka6@example.com",
+      "phone": "+15129060131",
+      "address": {
+        "street": "14184 Alma Street",
+        "city": "Burbank",
+        "postalCode": "58877-8352",
+        "country": "ES"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 9927,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "SFFOFIUS6",
+        "issueDate": "2023-01-28",
+        "expiryDate": "2033-01-28"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00189",
+      "fullName": "Cierra Bode",
+      "dateOfBirth": "1961-10-03",
+      "nationality": "ES",
+      "countryOfResidence": "ES",
+      "email": "cierra.bode73@example.com",
+      "phone": "+18665164846",
+      "address": {
+        "street": "46949 Hickle Ville",
+        "city": "Lindseyhaven",
+        "postalCode": "74999-6331",
+        "country": "ES"
+      },
+      "occupation": "Teacher",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 5119,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "Q04A318U7",
+        "issueDate": "2018-06-18",
+        "expiryDate": "2028-06-18"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00190",
+      "fullName": "Alex Leannon",
+      "dateOfBirth": "1998-02-20",
+      "nationality": "AU",
+      "countryOfResidence": "AU",
+      "email": "alex_leannon@example.com",
+      "phone": "+19084640117",
+      "address": {
+        "street": "98716 Church Road",
+        "city": "Lake Elsinore",
+        "postalCode": "02442-3447",
+        "country": "AU"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 8952,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "KOQ8WWED1",
+        "issueDate": "2020-11-08",
+        "expiryDate": "2030-11-08"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00191",
+      "fullName": "Nora Rau",
+      "dateOfBirth": "1978-03-30",
+      "nationality": "ES",
+      "countryOfResidence": "ES",
+      "email": "nora_rau@example.com",
+      "phone": "+15372549579",
+      "address": {
+        "street": "4621 N Pearl Street",
+        "city": "Bergeburgh",
+        "postalCode": "41815-3123",
+        "country": "ES"
+      },
+      "occupation": "Student",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 5045,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "S1FKCL3ZX",
+        "issueDate": "2025-05-11",
+        "expiryDate": "2035-05-11"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00192",
+      "fullName": "Stone Daniel",
+      "dateOfBirth": "1976-09-21",
+      "nationality": "AE",
+      "countryOfResidence": "AE",
+      "email": "stone_daniel@example.com",
+      "phone": "+14347827765",
+      "address": {
+        "street": "8491 Kub Lake",
+        "city": "North Hipolito",
+        "postalCode": "96077",
+        "country": "AE"
+      },
+      "occupation": "Accountant",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 3304,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "2R0EKZYXD",
+        "issueDate": "2018-01-04",
+        "expiryDate": "2028-01-04"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00193",
+      "fullName": "Kelly Gerhold-Erdman",
+      "dateOfBirth": "1997-11-12",
+      "nationality": "US",
+      "countryOfResidence": "US",
+      "email": "kelly_gerhold-erdman@example.com",
+      "phone": "+18932578318",
+      "address": {
+        "street": "9146 Grove Lane",
+        "city": "West Anika",
+        "postalCode": "00126",
+        "country": "US"
+      },
+      "occupation": "Electrician",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 14093,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "JBUBVNXJM",
+        "issueDate": "2025-10-17",
+        "expiryDate": "2035-10-17"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00194",
+      "fullName": "Jada Kohler",
+      "dateOfBirth": "1961-06-01",
+      "nationality": "CA",
+      "countryOfResidence": "CA",
+      "email": "jada_kohler@example.com",
+      "phone": "+16425468908",
+      "address": {
+        "street": "59879 Kirlin Estate",
+        "city": "Lake Brandoport",
+        "postalCode": "29617-3416",
+        "country": "CA"
+      },
+      "occupation": "Student",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 3062,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "F2AKEUGSM",
+        "issueDate": "2020-10-04",
+        "expiryDate": "2030-10-04"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00195",
+      "fullName": "Barton Fisher",
+      "dateOfBirth": "1987-02-19",
+      "nationality": "PA",
+      "countryOfResidence": "PA",
+      "email": "barton.fisher@example.com",
+      "phone": "+16008537411",
+      "address": {
+        "street": "803 State Avenue",
+        "city": "Haneside",
+        "postalCode": "99198-3787",
+        "country": "PA"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 10093,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "CPN5W1T8Z",
+        "issueDate": "2025-03-12",
+        "expiryDate": "2035-03-12"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00196",
+      "fullName": "Deanna Trantow",
+      "dateOfBirth": "1960-01-30",
+      "nationality": "ES",
+      "countryOfResidence": "ES",
+      "email": "deanna.trantow79@example.com",
+      "phone": "+14273763488",
+      "address": {
+        "street": "4713 Kuvalis Islands",
+        "city": "Troy",
+        "postalCode": "47895",
+        "country": "ES"
+      },
+      "occupation": "Accountant",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 5163,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "M6GMAMVZ4",
+        "issueDate": "2021-12-10",
+        "expiryDate": "2031-12-10"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00197",
+      "fullName": "Yesenia Ward",
+      "dateOfBirth": "1949-03-25",
+      "nationality": "FR",
+      "countryOfResidence": "FR",
+      "email": "yesenia.ward@example.com",
+      "phone": "+18927826141",
+      "address": {
+        "street": "69133 W Church Street",
+        "city": "Larsonshire",
+        "postalCode": "29869",
+        "country": "FR"
+      },
+      "occupation": "Retail Manager",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 4348,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "RU22DIIOW",
+        "issueDate": "2021-08-23",
+        "expiryDate": "2031-08-23"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00198",
+      "fullName": "Kaylah Schulist",
+      "dateOfBirth": "1982-04-28",
+      "nationality": "AU",
+      "countryOfResidence": "AU",
+      "email": "kaylah_schulist39@example.com",
+      "phone": "+14883377339",
+      "address": {
+        "street": "604 Rogelio Lodge",
+        "city": "Fayetteville",
+        "postalCode": "63627",
+        "country": "AU"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 11046,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "HLNP43O3N",
+        "issueDate": "2024-06-02",
+        "expiryDate": "2034-06-02"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00199",
+      "fullName": "Marta Hahn",
+      "dateOfBirth": "1987-05-26",
+      "nationality": "MX",
+      "countryOfResidence": "MX",
+      "email": "marta_hahn@example.com",
+      "phone": "+14987477812",
+      "address": {
+        "street": "314 Leannon Forks",
+        "city": "North Ceceliamouth",
+        "postalCode": "66314",
+        "country": "MX"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 508,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "O3QJMWUDM",
+        "issueDate": "2025-03-18",
+        "expiryDate": "2035-03-18"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00200",
+      "fullName": "Brennan Pacocha",
+      "dateOfBirth": "1978-06-13",
+      "nationality": "JP",
+      "countryOfResidence": "JP",
+      "email": "brennan_pacocha65@example.com",
+      "phone": "+12536324796",
+      "address": {
+        "street": "23452 Harmony Courts",
+        "city": "Palo Alto",
+        "postalCode": "89697-0938",
+        "country": "JP"
+      },
+      "occupation": "Retail Manager",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 927,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "8ASO85ZG6",
+        "issueDate": "2018-04-10",
+        "expiryDate": "2028-04-10"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "NORMAL",
+      "isSynthetic": true
+    },
+    {
+      "customerId": "CUST-00001",
+      "fullName": "Dahlia Wolf",
+      "dateOfBirth": "2008-12-02",
+      "nationality": "JP",
+      "countryOfResidence": "JP",
+      "email": "dahlia_wolf30@example.com",
+      "phone": "+14805536901",
+      "address": {
+        "street": "62910 Parker Trafficway",
+        "city": "Lebsackport",
+        "postalCode": "55424",
+        "country": "JP"
+      },
+      "occupation": "Retired",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 833,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "77OQU36Z0",
+        "issueDate": "2022-03-11",
+        "expiryDate": "2032-03-11"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "MINOR_17Y364D",
+      "isSynthetic": true,
+      "expectedKycStatus": "REJECTED"
+    },
+    {
+      "customerId": "CUST-00002",
+      "fullName": "Jada O'Keefe",
+      "dateOfBirth": "2008-12-01",
+      "nationality": "US",
+      "countryOfResidence": "US",
+      "email": "jada_okeefe@example.com",
+      "phone": "+17293353542",
+      "address": {
+        "street": "118 Elm Close",
+        "city": "Revere",
+        "postalCode": "21288-0597",
+        "country": "US"
+      },
+      "occupation": "Software Engineer",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 14630,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "MW7XAXFBN",
+        "issueDate": "2022-01-17",
+        "expiryDate": "2031-12-01"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "EXACTLY_18",
+      "isSynthetic": true,
+      "expectedKycStatus": "VERIFIED"
+    },
+    {
+      "customerId": "CUST-00003",
+      "fullName": "Loy Metz",
+      "dateOfBirth": "1975-07-09",
+      "nationality": "NG",
+      "countryOfResidence": "NG",
+      "email": "loy.metz39@example.com",
+      "phone": "+19666098823",
+      "address": {
+        "street": "9147 Northfield Road",
+        "city": "Marianneboro",
+        "postalCode": "26221",
+        "country": "NG"
+      },
+      "occupation": "Small Business Owner",
+      "employmentStatus": "EMPLOYED",
+      "expectedMonthlyVolumeUsd": 9193,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "NMT5Z4PRR",
+        "issueDate": "2026-02-07",
+        "expiryDate": "2026-11-30"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "DOC_EXPIRED_YESTERDAY",
+      "isSynthetic": true,
+      "expectedKycStatus": "REJECTED"
+    },
+    {
+      "customerId": "CUST-00004",
+      "fullName": "Julio Bruen",
+      "dateOfBirth": "1957-10-22",
+      "nationality": "CA",
+      "countryOfResidence": "CA",
+      "email": "julio_bruen@example.com",
+      "phone": "+16369128869",
+      "address": {
+        "street": "22179 Abe Fields",
+        "city": "Owensboro",
+        "postalCode": "21094-0120",
+        "country": "CA"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "RETIRED",
+      "expectedMonthlyVolumeUsd": 916,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "1WU6SVLLJ",
+        "issueDate": "2019-01-09",
+        "expiryDate": "2026-12-01"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "DOC_EXPIRES_TODAY",
+      "isSynthetic": true,
+      "expectedKycStatus": "VERIFIED"
+    },
+    {
+      "customerId": "CUST-00005",
+      "fullName": "Dale King",
+      "dateOfBirth": "1972-07-09",
+      "nationality": "PA",
+      "countryOfResidence": "PA",
+      "email": "dale_king67@example.com",
+      "phone": "+13376570164",
+      "occupation": "Electrician",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 12763,
+      "idDocument": {
+        "type": "PASSPORT",
+        "number": "FTETLZ5VC",
+        "issueDate": "2021-11-13",
+        "expiryDate": "2031-11-13"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "MISSING_ADDRESS",
+      "isSynthetic": true,
+      "expectedKycStatus": "PENDING"
+    },
+    {
+      "customerId": "CUST-00006",
+      "fullName": "Althea Leffler",
+      "dateOfBirth": "1972-01-15",
+      "nationality": "MX",
+      "countryOfResidence": "MX",
+      "email": "althea.leffler51@example.com",
+      "phone": "+19095254903",
+      "address": {
+        "street": "60158 Juniper Close",
+        "city": "Fargo",
+        "postalCode": "70678-7087",
+        "country": "MX"
+      },
+      "occupation": "Graphic Designer",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 4942,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "",
+        "issueDate": "2022-01-08",
+        "expiryDate": "2032-01-08"
+      },
+      "pepStatus": false,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "MISSING_ID_NUMBER",
+      "isSynthetic": true,
+      "expectedKycStatus": "PENDING"
+    },
+    {
+      "customerId": "CUST-00007",
+      "fullName": "Amina Sampleton",
+      "dateOfBirth": "1990-07-02",
+      "nationality": "MX",
+      "countryOfResidence": "MX",
+      "email": "gerardo_becker@example.com",
+      "phone": "+19482920067",
+      "address": {
+        "street": "633 Sherman Harbor",
+        "city": "East Ignacioview",
+        "postalCode": "54748-2404",
+        "country": "MX"
+      },
+      "occupation": "Student",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 2679,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "CWTL7L1W9",
+        "issueDate": "2021-12-23",
+        "expiryDate": "2029-12-01"
+      },
+      "pepStatus": true,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "PEP_MATCH",
+      "isSynthetic": true,
+      "expectedKycStatus": "EDD_REQUIRED"
+    },
+    {
+      "customerId": "CUST-00008",
+      "fullName": "Ivana Placeholder",
+      "dateOfBirth": "2007-10-20",
+      "nationality": "AU",
+      "countryOfResidence": "AU",
+      "email": "jany_kassulke@example.com",
+      "phone": "+18516515389",
+      "address": {
+        "street": "679 Batz Extension",
+        "city": "West Reed",
+        "postalCode": "60756-0990",
+        "country": "AU"
+      },
+      "occupation": "Nurse",
+      "employmentStatus": "SELF_EMPLOYED",
+      "expectedMonthlyVolumeUsd": 12250,
+      "idDocument": {
+        "type": "DRIVING_LICENCE",
+        "number": "390EAHOJ0",
+        "issueDate": "2025-01-07",
+        "expiryDate": "2029-12-01"
+      },
+      "pepStatus": false,
+      "sanctionsHit": true,
+      "applicationDate": "2026-12-01",
+      "scenario": "SANCTIONS_MATCH",
+      "isSynthetic": true,
+      "expectedKycStatus": "REJECTED"
+    },
+    {
+      "customerId": "CUST-00009",
+      "fullName": "Maria Examplova",
+      "dateOfBirth": "1961-02-10",
+      "nationality": "IR",
+      "countryOfResidence": "IR",
+      "email": "alexane_pfannerstill59@example.com",
+      "phone": "+12098906774",
+      "address": {
+        "street": "56974 Railway Street",
+        "city": "West Demarcusview",
+        "postalCode": "13327",
+        "country": "IR"
+      },
+      "occupation": "Teacher",
+      "employmentStatus": "STUDENT",
+      "expectedMonthlyVolumeUsd": 14219,
+      "idDocument": {
+        "type": "NATIONAL_ID",
+        "number": "VW34LG227",
+        "issueDate": "2024-09-29",
+        "expiryDate": "2030-12-01"
+      },
+      "pepStatus": true,
+      "sanctionsHit": false,
+      "applicationDate": "2026-12-01",
+      "scenario": "HIGH_RISK_COUNTRY_PEP",
+      "isSynthetic": true,
+      "expectedRiskRating": "HIGH",
+      "expectedKycStatus": "EDD_REQUIRED"
+    }
+  ]
+}
