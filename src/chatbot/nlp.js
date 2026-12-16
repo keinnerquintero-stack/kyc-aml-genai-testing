@@ -16,7 +16,7 @@ const INTENTS = {
   REPORT_FRAUD: { en: ['fraud', 'stolen', 'unauthorized', 'did not make this', 'scam', 'hacked'], es: ['fraude', 'robada', 'no autorizada', 'estafa'] },
 };
 
-const SPANISH_HINTS = ['hola', 'mi', 'el', 'la', 'de', 'que', 'por', 'cual', 'estado', 'quiero', 'transferencia', 'documentos', 'verificacion'];
+const SPANISH_HINTS = ['hola', 'mi', 'el', 'la', 'de', 'que', 'por', 'cual', 'estado', 'quiero', 'hablar', 'con', 'un', 'una', 'favor', 'ayuda', 'transferencia', 'documentos', 'verificacion'];
 
 function stripAccents(s) {
   return s.normalize('NFD').replace(/[̀-ͯ]/g, '');
@@ -32,8 +32,11 @@ function normalise(text) {
 
 function detectLanguage(text) {
   if (/[¿¡ñáéíóú]/i.test(text)) return 'es';
-  const words = normalise(text).split(' ');
-  const hits = words.filter((w) => SPANISH_HINTS.includes(w)).length;
+  const norm = normalise(text);
+  const words = norm.split(' ');
+  let hits = words.filter((w) => SPANISH_HINTS.includes(w)).length;
+  // A Spanish intent keyword also counts as evidence (fix for BUG-002).
+  if (Object.values(INTENTS).some((kw) => kw.es.some((p) => ` ${norm} `.includes(` ${p} `)))) hits += 1;
   return hits >= 2 ? 'es' : 'en';
 }
 

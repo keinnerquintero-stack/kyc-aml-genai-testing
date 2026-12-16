@@ -11,7 +11,7 @@ const MANDATORY = ['fullName', 'dateOfBirth', 'nationality', 'address', 'idDocum
 const get = (obj, dotted) => dotted.split('.').reduce((o, k) => (o == null ? undefined : o[k]), obj);
 const isBlank = (v) => v === undefined || v === null || (typeof v === 'string' && v.trim() === '');
 const toDate = (s) => new Date(`${s}T00:00:00Z`);
-const normaliseName = (s) => String(s || '').toLowerCase().replace(/[^a-z ]/g, '').replace(/\s+/g, ' ').trim();
+const normaliseName = require('../shared/normaliseName');
 
 function missingFields(customer) {
   return MANDATORY.filter((f) => isBlank(get(customer, f)));

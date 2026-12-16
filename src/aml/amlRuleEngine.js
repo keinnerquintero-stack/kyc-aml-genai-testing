@@ -3,11 +3,12 @@
  * AML transaction monitoring rules (REQ-AML-01..06, REQ-SCAL-01, REQ-PERF-02).
  */
 const ref = require('../config/reference-data');
+const normaliseName = require('../shared/normaliseName');
 
 const T = ref.THRESHOLDS;
 const SCORES = { LARGE_CASH: 40, STRUCTURING: 75, HIGH_RISK_COUNTRY: 60, RAPID_MOVEMENT: 70, SANCTIONED_COUNTERPARTY: 100 };
 const HOUR = 3600 * 1000;
-const sanctioned = new Set(ref.SANCTIONS_LIST.map((n) => n.toLowerCase().trim()));
+const sanctioned = new Set(ref.SANCTIONS_LIST.map(normaliseName));
 
 const isCash = (t) => t.type === 'CASH_DEPOSIT' || t.type === 'CASH_WITHDRAWAL';
 const isWire = (t) => t.type === 'WIRE_IN' || t.type === 'WIRE_OUT';
@@ -16,7 +17,7 @@ function singleTransactionRules(t) {
   const hits = [];
   if (isCash(t) && t.amount >= T.largeCashUsd) hits.push('LARGE_CASH');
   if (isWire(t) && ref.HIGH_RISK_COUNTRIES.includes(t.counterpartyCountry)) hits.push('HIGH_RISK_COUNTRY');
-  if (sanctioned.has(String(t.counterpartyName || '').toLowerCase().trim())) hits.push('SANCTIONED_COUNTERPARTY');
+  if (sanctioned.has(normaliseName(t.counterpartyName))) hits.push('SANCTIONED_COUNTERPARTY');
   return hits;
 }
 
