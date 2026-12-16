@@ -1,0 +1,572 @@
+{
+  "note": "Planning data for the Agile plan (docs/02-agile-plan.md). Team, dates and sprint events are a planning simulation for the TechSpark scenario.",
+  "team": [
+    {
+      "role": "Test Manager / Scrum Master",
+      "member": "Keinner Quintero",
+      "capacityPerSprint": 6
+    },
+    {
+      "role": "QA Engineer 1",
+      "member": "QA-A (fictional)",
+      "capacityPerSprint": 6
+    },
+    {
+      "role": "QA Engineer 2",
+      "member": "QA-B (fictional)",
+      "capacityPerSprint": 6,
+      "leftAfter": "S2"
+    },
+    {
+      "role": "SDET (test automation)",
+      "member": "SDET-C (fictional)",
+      "capacityPerSprint": 6,
+      "leftAfter": "S2"
+    },
+    {
+      "role": "Developer",
+      "member": "DEV-D (fictional)",
+      "capacityPerSprint": 6
+    }
+  ],
+  "epics": [
+    {
+      "id": "EP-1",
+      "title": "Requirements and domain discovery",
+      "goal": "Close the KYC/AML knowledge gap with GenAI and agree measurable requirements"
+    },
+    {
+      "id": "EP-2",
+      "title": "Synthetic test data",
+      "goal": "Reproducible Faker datasets for KYC customers and AML transactions"
+    },
+    {
+      "id": "EP-3",
+      "title": "KYC onboarding verification",
+      "goal": "Prove onboarding rules, screening and risk rating"
+    },
+    {
+      "id": "EP-4",
+      "title": "AML transaction monitoring",
+      "goal": "Prove every AML typology is detected with no false positives"
+    },
+    {
+      "id": "EP-5",
+      "title": "AI support assistant (chatbot and NLP)",
+      "goal": "Prove the assistant is helpful, safe and compliant"
+    },
+    {
+      "id": "EP-6",
+      "title": "Integration, scalability and performance",
+      "goal": "Prove the platform works with existing systems and at volume"
+    },
+    {
+      "id": "EP-7",
+      "title": "Test reporting and traceability",
+      "goal": "Automated RTM report, defect log and closure"
+    }
+  ],
+  "stories": [
+    {
+      "id": "US-01",
+      "epic": "EP-1",
+      "role": "Test Manager",
+      "want": "a GenAI-generated, reviewed requirement list covering chatbot, NLP, integration, scalability and performance",
+      "benefit": "the team tests against agreed, measurable requirements",
+      "reqs": [
+        "all"
+      ],
+      "points": 5,
+      "moscow": "Must",
+      "bv": 10,
+      "tc": 10,
+      "rr": 9,
+      "sprint": "S1"
+    },
+    {
+      "id": "US-02",
+      "epic": "EP-1",
+      "role": "Test Manager",
+      "want": "an AI ambiguity review of the requirements with boundary questions answered",
+      "benefit": "acceptance criteria have clear pass/fail oracles",
+      "reqs": [
+        "all"
+      ],
+      "points": 3,
+      "moscow": "Must",
+      "bv": 8,
+      "tc": 9,
+      "rr": 9,
+      "sprint": "S1"
+    },
+    {
+      "id": "US-03",
+      "epic": "EP-2",
+      "role": "QA engineer",
+      "want": "a seeded Faker generator for synthetic KYC customers with labelled edge cases",
+      "benefit": "tests never use real customer data and are reproducible",
+      "reqs": [
+        "REQ-SEC-01",
+        "REQ-KYC-01",
+        "REQ-KYC-02",
+        "REQ-KYC-03",
+        "REQ-KYC-04"
+      ],
+      "points": 5,
+      "moscow": "Must",
+      "bv": 9,
+      "tc": 9,
+      "rr": 8,
+      "sprint": "S1"
+    },
+    {
+      "id": "US-04",
+      "epic": "EP-2",
+      "role": "QA engineer",
+      "want": "a seeded Faker generator for AML transactions with injected, labelled suspicious patterns",
+      "benefit": "detection can be measured against a known answer",
+      "reqs": [
+        "REQ-SEC-01",
+        "REQ-AML-01",
+        "REQ-AML-02",
+        "REQ-AML-03",
+        "REQ-AML-04",
+        "REQ-AML-05"
+      ],
+      "points": 8,
+      "moscow": "Must",
+      "bv": 9,
+      "tc": 9,
+      "rr": 8,
+      "sprint": "S1"
+    },
+    {
+      "id": "US-05",
+      "epic": "EP-3",
+      "role": "compliance analyst",
+      "want": "incomplete, underage and expired-document applications to be stopped",
+      "benefit": "only eligible customers are onboarded",
+      "reqs": [
+        "REQ-KYC-01",
+        "REQ-KYC-02",
+        "REQ-KYC-03"
+      ],
+      "points": 5,
+      "moscow": "Must",
+      "bv": 9,
+      "tc": 8,
+      "rr": 8,
+      "sprint": "S1"
+    },
+    {
+      "id": "US-08",
+      "epic": "EP-4",
+      "role": "compliance analyst",
+      "want": "large cash and high-risk country transactions to raise alerts",
+      "benefit": "regulatory reports are filed on time",
+      "reqs": [
+        "REQ-AML-01",
+        "REQ-AML-03"
+      ],
+      "points": 3,
+      "moscow": "Must",
+      "bv": 9,
+      "tc": 8,
+      "rr": 8,
+      "sprint": "S1"
+    },
+    {
+      "id": "US-06",
+      "epic": "EP-3",
+      "role": "compliance analyst",
+      "want": "every customer screened against sanctions and PEP lists",
+      "benefit": "the bank never onboards a sanctioned person",
+      "reqs": [
+        "REQ-KYC-04"
+      ],
+      "points": 8,
+      "moscow": "Must",
+      "bv": 10,
+      "tc": 9,
+      "rr": 10,
+      "sprint": "S2"
+    },
+    {
+      "id": "US-09",
+      "epic": "EP-4",
+      "role": "compliance analyst",
+      "want": "structuring (split cash deposits) to be detected",
+      "benefit": "customers cannot avoid the cash threshold",
+      "reqs": [
+        "REQ-AML-02"
+      ],
+      "points": 5,
+      "moscow": "Must",
+      "bv": 9,
+      "tc": 8,
+      "rr": 9,
+      "sprint": "S2"
+    },
+    {
+      "id": "US-10",
+      "epic": "EP-4",
+      "role": "compliance analyst",
+      "want": "rapid movement of funds and sanctioned counterparties to be caught",
+      "benefit": "mule accounts and sanctions breaches are stopped",
+      "reqs": [
+        "REQ-AML-04",
+        "REQ-AML-05"
+      ],
+      "points": 5,
+      "moscow": "Must",
+      "bv": 10,
+      "tc": 8,
+      "rr": 10,
+      "sprint": "S2",
+      "carriedTo": "S3"
+    },
+    {
+      "id": "US-12",
+      "epic": "EP-5",
+      "role": "bank customer",
+      "want": "the assistant to understand my question however I type it",
+      "benefit": "I get help without learning special commands",
+      "reqs": [
+        "REQ-NLP-01",
+        "REQ-NLP-02"
+      ],
+      "points": 5,
+      "moscow": "Must",
+      "bv": 8,
+      "tc": 7,
+      "rr": 6,
+      "sprint": "S2"
+    },
+    {
+      "id": "US-14",
+      "epic": "EP-5",
+      "role": "compliance analyst",
+      "want": "card numbers, IBANs and e-mails masked in transcripts, and amounts and references extracted",
+      "benefit": "chat logs never leak PII and agents see context",
+      "reqs": [
+        "REQ-NLP-04",
+        "REQ-NLP-05"
+      ],
+      "points": 5,
+      "moscow": "Must",
+      "bv": 9,
+      "tc": 8,
+      "rr": 9,
+      "sprint": "S2"
+    },
+    {
+      "id": "US-15",
+      "epic": "EP-5",
+      "role": "bank customer",
+      "want": "the assistant to tell me my KYC status and missing documents, and pass me to a human when needed",
+      "benefit": "I can finish onboarding without calling the bank",
+      "reqs": [
+        "REQ-CHAT-01",
+        "REQ-CHAT-02",
+        "REQ-CHAT-03"
+      ],
+      "points": 5,
+      "replannedPoints": 3,
+      "moscow": "Must",
+      "bv": 9,
+      "tc": 7,
+      "rr": 6,
+      "sprint": "S3"
+    },
+    {
+      "id": "US-16",
+      "epic": "EP-5",
+      "role": "compliance analyst",
+      "want": "the assistant never to reveal an AML alert or investigation",
+      "benefit": "the bank does not commit a tipping-off offence",
+      "reqs": [
+        "REQ-CHAT-04"
+      ],
+      "points": 3,
+      "moscow": "Must",
+      "bv": 10,
+      "tc": 8,
+      "rr": 10,
+      "sprint": "S3"
+    },
+    {
+      "id": "US-17",
+      "epic": "EP-6",
+      "role": "platform engineer",
+      "want": "the core banking adapter and CRM hand-off tested",
+      "benefit": "the assistant works with the bank's existing systems",
+      "reqs": [
+        "REQ-INT-01",
+        "REQ-INT-02"
+      ],
+      "points": 5,
+      "replannedPoints": 3,
+      "moscow": "Must",
+      "bv": 8,
+      "tc": 7,
+      "rr": 8,
+      "sprint": "S3"
+    },
+    {
+      "id": "US-20",
+      "epic": "EP-7",
+      "role": "Test Manager",
+      "want": "an automated test report mapped to the RTM from the Jest results",
+      "benefit": "stakeholders see requirement coverage after every run",
+      "reqs": [
+        "all"
+      ],
+      "points": 8,
+      "moscow": "Must",
+      "bv": 9,
+      "tc": 8,
+      "rr": 7,
+      "sprint": "S3",
+      "replannedSprint": "S4"
+    },
+    {
+      "id": "US-07",
+      "epic": "EP-3",
+      "role": "compliance analyst",
+      "want": "customers rated LOW, MEDIUM or HIGH risk with the right review date",
+      "benefit": "high-risk customers are reviewed more often",
+      "reqs": [
+        "REQ-KYC-05",
+        "REQ-KYC-06"
+      ],
+      "points": 3,
+      "moscow": "Should",
+      "bv": 7,
+      "tc": 5,
+      "rr": 7,
+      "sprint": "S3"
+    },
+    {
+      "id": "US-11",
+      "epic": "EP-4",
+      "role": "compliance analyst",
+      "want": "alerts scored 0-100 with high scores escalated",
+      "benefit": "analysts work on the riskiest alerts first",
+      "reqs": [
+        "REQ-AML-06"
+      ],
+      "points": 3,
+      "moscow": "Should",
+      "bv": 7,
+      "tc": 5,
+      "rr": 6,
+      "sprint": "S3",
+      "replannedSprint": "S5"
+    },
+    {
+      "id": "US-22",
+      "epic": "EP-5",
+      "role": "bank customer",
+      "want": "a greeting with a help menu",
+      "benefit": "I know what the assistant can do",
+      "reqs": [
+        "REQ-CHAT-05"
+      ],
+      "points": 1,
+      "moscow": "Should",
+      "bv": 4,
+      "tc": 3,
+      "rr": 2,
+      "sprint": "S3"
+    },
+    {
+      "id": "US-13",
+      "epic": "EP-5",
+      "role": "bank customer",
+      "want": "to use the assistant in Spanish",
+      "benefit": "Spanish-speaking customers are served",
+      "reqs": [
+        "REQ-NLP-03"
+      ],
+      "points": 3,
+      "moscow": "Should",
+      "bv": 6,
+      "tc": 4,
+      "rr": 4,
+      "sprint": "S4",
+      "replannedSprint": "S5"
+    },
+    {
+      "id": "US-18",
+      "epic": "EP-6",
+      "role": "platform engineer",
+      "want": "upstream calls retried and failing gracefully",
+      "benefit": "a short outage does not break customer chats",
+      "reqs": [
+        "REQ-INT-03"
+      ],
+      "points": 3,
+      "moscow": "Should",
+      "bv": 6,
+      "tc": 4,
+      "rr": 7,
+      "sprint": "S4",
+      "replannedSprint": "S5"
+    },
+    {
+      "id": "US-19",
+      "epic": "EP-6",
+      "role": "platform engineer",
+      "want": "batch screening and response times checked at volume",
+      "benefit": "we know the platform scales before go-live",
+      "reqs": [
+        "REQ-SCAL-01",
+        "REQ-PERF-01",
+        "REQ-PERF-02"
+      ],
+      "points": 5,
+      "replannedPoints": 3,
+      "moscow": "Should",
+      "bv": 7,
+      "tc": 5,
+      "rr": 7,
+      "sprint": "S4"
+    },
+    {
+      "id": "US-21",
+      "epic": "EP-7",
+      "role": "release owner",
+      "want": "test execution evidence, a defect log and a closure report",
+      "benefit": "I can make an informed go/no-go decision",
+      "reqs": [
+        "all"
+      ],
+      "points": 5,
+      "moscow": "Must",
+      "bv": 9,
+      "tc": 9,
+      "rr": 8,
+      "sprint": "S4"
+    },
+    {
+      "id": "US-23",
+      "epic": "EP-6",
+      "role": "platform engineer",
+      "want": "proof that replies are stateless",
+      "benefit": "the assistant can scale horizontally",
+      "reqs": [
+        "REQ-SCAL-02"
+      ],
+      "points": 2,
+      "moscow": "Could",
+      "bv": 3,
+      "tc": 2,
+      "rr": 3,
+      "sprint": "S4"
+    }
+  ],
+  "sprints": [
+    {
+      "id": "S1",
+      "dates": "Jan 5 - Jan 16",
+      "goal": "Understand the domain and have reproducible synthetic data",
+      "planned": 29,
+      "completed": 29,
+      "teamSize": 5
+    },
+    {
+      "id": "S2",
+      "dates": "Jan 19 - Jan 30",
+      "goal": "Core KYC screening and AML rules under test",
+      "planned": 28,
+      "completed": 23,
+      "teamSize": 5
+    },
+    {
+      "id": "S3",
+      "dates": "Feb 2 - Feb 13",
+      "goal": "Assistant safety and integrations under test (re-planned)",
+      "planned": 18,
+      "completed": 18,
+      "teamSize": 3
+    },
+    {
+      "id": "S4",
+      "dates": "Feb 16 - Feb 27",
+      "goal": "RTM reporting, non-functional checks and closure evidence (re-planned)",
+      "planned": 18,
+      "completed": 18,
+      "teamSize": 3
+    },
+    {
+      "id": "S5",
+      "dates": "Mar 2 - Mar 6 (1 week)",
+      "goal": "Stabilisation: remaining Should/Could stories (added in the re-plan)",
+      "planned": 9,
+      "completed": 9,
+      "teamSize": 3
+    }
+  ],
+  "originalPlan": {
+    "S1": 29,
+    "S2": 28,
+    "S3": 28,
+    "S4": 18
+  },
+  "burndownS2": {
+    "ideal": [
+      28,
+      25.2,
+      22.4,
+      19.6,
+      16.8,
+      14,
+      11.2,
+      8.4,
+      5.6,
+      2.8,
+      0
+    ],
+    "actual": [
+      28,
+      28,
+      25,
+      25,
+      20,
+      20,
+      18,
+      13,
+      10,
+      5,
+      5
+    ]
+  },
+  "burndownS3": {
+    "ideal": [
+      18,
+      16.2,
+      14.4,
+      12.6,
+      10.8,
+      9,
+      7.2,
+      5.4,
+      3.6,
+      1.8,
+      0
+    ],
+    "actual": [
+      18,
+      18,
+      15,
+      15,
+      12,
+      10,
+      10,
+      7,
+      4,
+      1,
+      0
+    ]
+  }
+}

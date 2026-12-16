@@ -10,7 +10,8 @@
     "test": "jest",
     "test:report": "node scripts/run-tests.js",
     "rtm": "node scripts/generate-rtm-report.js",
-    "start": "npm run data && npm run test:report"
+    "start": "npm run data && npm run test:report",
+    "docs": "node scripts/generate-docs.js && node scripts/generate-sprint-charts.js"
   },
   "keywords": [
     "kyc",
