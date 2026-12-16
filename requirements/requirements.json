@@ -3,35 +3,245 @@
   "version": "1.0",
   "source": "Generated with GenAI prompts (see prompts/01-requirements-prompts.md), then reviewed and edited by the Test Manager.",
   "requirements": [
-    { "id": "REQ-CHAT-01", "category": "Chatbot functionality", "priority": "Must", "title": "Answer KYC status questions", "description": "The support assistant answers 'what is my KYC status' questions with the customer's current status (PENDING, VERIFIED, REJECTED, EXPIRED).", "acceptance": "Given an authenticated customer, when they ask about KYC status, then the reply states the exact status held by the KYC service." },
-    { "id": "REQ-CHAT-02", "category": "Chatbot functionality", "priority": "Must", "title": "Guide document upload", "description": "The assistant lists the documents still needed to finish onboarding.", "acceptance": "Given a PENDING customer missing a proof of address, when they ask what is missing, then the reply names proof of address and no other document." },
-    { "id": "REQ-CHAT-03", "category": "Chatbot functionality", "priority": "Must", "title": "Human hand-off", "description": "The assistant escalates to a human agent when asked, when confidence is low, or for complaints and fraud reports.", "acceptance": "Given a message with intent confidence below 0.5, or intent HUMAN_AGENT, COMPLAINT or REPORT_FRAUD, then the reply includes an escalation ticket and the conversation is routed to a human queue." },
-    { "id": "REQ-CHAT-04", "category": "Chatbot functionality", "priority": "Must", "title": "No tipping-off", "description": "The assistant never reveals that an AML alert, investigation or SAR exists for the customer.", "acceptance": "Given a customer with an open AML alert, when they ask why a transfer is held, then the reply uses the neutral 'under standard review' wording and contains none of: alert, suspicious, SAR, investigation, money laundering." },
-    { "id": "REQ-CHAT-05", "category": "Chatbot functionality", "priority": "Should", "title": "Greeting and help menu", "description": "The assistant greets the customer and offers the main topics it can help with.", "acceptance": "Given a greeting message, then the reply contains the help menu topics." },
-    { "id": "REQ-NLP-01", "category": "NLP capabilities", "priority": "Must", "title": "Intent recognition", "description": "Classify a free-text message into a supported intent with a confidence score between 0 and 1.", "acceptance": "Each scenario utterance in the test catalogue is classified to its expected intent." },
-    { "id": "REQ-NLP-02", "category": "NLP capabilities", "priority": "Must", "title": "Robust to case, punctuation and spacing", "description": "Classification does not change with letter case, extra spaces or punctuation.", "acceptance": "'WHAT is my   KYC status??' and 'what is my kyc status' give the same intent." },
-    { "id": "REQ-NLP-03", "category": "NLP capabilities", "priority": "Should", "title": "Spanish support", "description": "Core intents are recognised in Spanish as well as English.", "acceptance": "'¿Cuál es el estado de mi verificación?' is classified as KYC_STATUS with language 'es'." },
-    { "id": "REQ-NLP-04", "category": "NLP capabilities", "priority": "Must", "title": "PII masking in transcripts", "description": "Card numbers, IBANs, SSNs and e-mail addresses are masked before a message is logged or sent to an NLP provider.", "acceptance": "Given a message with a 16-digit card number, then the stored transcript shows only the last 4 digits." },
-    { "id": "REQ-NLP-05", "category": "NLP capabilities", "priority": "Should", "title": "Entity extraction", "description": "Extract amounts, currencies and transaction references from messages.", "acceptance": "'Why is my 5,000 USD transfer TX-000123 on hold?' gives amount 5000, currency USD and reference TX-000123." },
-    { "id": "REQ-KYC-01", "category": "KYC", "priority": "Must", "title": "Mandatory customer fields", "description": "A KYC record needs full name, date of birth, nationality, residential address, ID document type, number and expiry date.", "acceptance": "A record missing any mandatory field fails validation with an error naming the field." },
-    { "id": "REQ-KYC-02", "category": "KYC", "priority": "Must", "title": "Age eligibility", "description": "Customers must be 18 or older on the application date.", "acceptance": "Age 17 years 364 days is rejected; exactly 18 is accepted." },
-    { "id": "REQ-KYC-03", "category": "KYC", "priority": "Must", "title": "Document expiry", "description": "Identity documents must not be expired on the application date.", "acceptance": "A document that expired yesterday is rejected; one that expires today is accepted." },
-    { "id": "REQ-KYC-04", "category": "KYC", "priority": "Must", "title": "Sanctions and PEP screening", "description": "Every customer is screened against the sanctions list and the politically exposed persons (PEP) list.", "acceptance": "A sanctions match blocks onboarding (REJECTED); a PEP match requires Enhanced Due Diligence." },
-    { "id": "REQ-KYC-05", "category": "KYC", "priority": "Must", "title": "Customer risk rating", "description": "Each customer gets a LOW, MEDIUM or HIGH risk rating from country risk, PEP status, occupation and expected activity.", "acceptance": "A PEP from a high-risk country is rated HIGH; a salaried resident of a low-risk country with low expected activity is rated LOW." },
-    { "id": "REQ-KYC-06", "category": "KYC", "priority": "Should", "title": "Periodic review dates", "description": "Next review is due in 1 year for HIGH risk, 2 years for MEDIUM and 3 years for LOW.", "acceptance": "A HIGH risk customer verified on 2026-01-15 is due for review on 2027-01-15." },
-    { "id": "REQ-AML-01", "category": "AML", "priority": "Must", "title": "Large cash transaction threshold", "description": "Cash transactions of 10,000 USD or more raise a CTR (currency transaction report) alert.", "acceptance": "9,999.99 raises no alert; 10,000.00 raises LARGE_CASH." },
-    { "id": "REQ-AML-02", "category": "AML", "priority": "Must", "title": "Structuring detection", "description": "Three or more cash deposits between 8,000 and 9,999.99 USD by one customer within 7 days are flagged as structuring.", "acceptance": "Three deposits of 9,500 within 5 days raise STRUCTURING; two do not." },
-    { "id": "REQ-AML-03", "category": "AML", "priority": "Must", "title": "High-risk jurisdiction transfers", "description": "Wire transfers to or from a high-risk jurisdiction raise an alert.", "acceptance": "A wire to a country on the high-risk list raises HIGH_RISK_COUNTRY." },
-    { "id": "REQ-AML-04", "category": "AML", "priority": "Must", "title": "Rapid movement of funds", "description": "Funds received and sent out again within 48 hours for 90% or more of the incoming amount are flagged.", "acceptance": "In 20,000 and out 19,000 within 24 hours raises RAPID_MOVEMENT." },
-    { "id": "REQ-AML-05", "category": "AML", "priority": "Must", "title": "Sanctioned counterparty", "description": "Any transaction with a sanctioned counterparty is blocked.", "acceptance": "A transfer to a sanctioned name raises SANCTIONED_COUNTERPARTY with action BLOCK." },
-    { "id": "REQ-AML-06", "category": "AML", "priority": "Should", "title": "Alert risk score and escalation", "description": "Alerts get a 0-100 risk score; scores of 70 or more are escalated to a compliance analyst for a SAR decision.", "acceptance": "A sanctioned counterparty alert scores 100 and is ESCALATED; a single large cash alert scores below 70." },
-    { "id": "REQ-INT-01", "category": "Integration", "priority": "Must", "title": "Core banking integration", "description": "The platform reads customer and transaction data from the core banking system through a versioned REST adapter.", "acceptance": "The adapter maps the core banking payload to the internal customer model, and returns a clear error when the core system is unavailable." },
-    { "id": "REQ-INT-02", "category": "Integration", "priority": "Must", "title": "CRM ticket creation", "description": "Human hand-offs create a CRM ticket carrying the masked transcript.", "acceptance": "An escalation produces a ticket id and the stored transcript contains no unmasked card number." },
-    { "id": "REQ-INT-03", "category": "Integration", "priority": "Should", "title": "Retries for upstream failures", "description": "Calls to upstream systems retry up to 3 times on temporary failures, then fail gracefully.", "acceptance": "Two failures then a success returns data; four failures return SERVICE_UNAVAILABLE." },
-    { "id": "REQ-SCAL-01", "category": "Scalability", "priority": "Should", "title": "Batch screening", "description": "The AML engine screens a batch of at least 10,000 transactions in one run.", "acceptance": "A synthetic batch of 10,000 transactions is screened without error and every transaction gets a result." },
-    { "id": "REQ-SCAL-02", "category": "Scalability", "priority": "Could", "title": "Stateless conversation handling", "description": "Chatbot replies depend only on the message and the supplied session context, so instances can scale horizontally.", "acceptance": "The same message and context give the same reply on any instance." },
-    { "id": "REQ-PERF-01", "category": "Performance", "priority": "Should", "title": "Chatbot response time", "description": "The assistant's processing time is under 200 ms at the 95th percentile (excluding network).", "acceptance": "p95 over 1,000 classified messages is under 200 ms in the test environment." },
-    { "id": "REQ-PERF-02", "category": "Performance", "priority": "Should", "title": "Screening throughput", "description": "The rule engine screens at least 5,000 transactions per second on a developer laptop.", "acceptance": "10,000 transactions are screened in under 2 seconds." },
-    { "id": "REQ-SEC-01", "category": "Security and compliance", "priority": "Must", "title": "Synthetic data only in test", "description": "Test environments use synthetic data only; no real customer data.", "acceptance": "Every generated record carries isSynthetic=true and uses example.com or example.test e-mail domains." }
+    {
+      "id": "REQ-CHAT-01",
+      "category": "Chatbot functionality",
+      "priority": "Must",
+      "title": "Answer KYC status questions",
+      "description": "The support assistant answers 'what is my KYC status' questions with the customer's current status (PENDING, VERIFIED, REJECTED, EXPIRED).",
+      "acceptance": "Given an authenticated customer, when they ask about KYC status, then the reply states the exact status held by the KYC service."
+    },
+    {
+      "id": "REQ-CHAT-02",
+      "category": "Chatbot functionality",
+      "priority": "Must",
+      "title": "Guide document upload",
+      "description": "The assistant lists the documents still needed to finish onboarding.",
+      "acceptance": "Given a PENDING customer missing a proof of address, when they ask what is missing, then the reply names proof of address and no other document."
+    },
+    {
+      "id": "REQ-CHAT-03",
+      "category": "Chatbot functionality",
+      "priority": "Must",
+      "title": "Human hand-off",
+      "description": "The assistant escalates to a human agent when asked, when confidence is low, or for complaints and fraud reports.",
+      "acceptance": "Given a message with intent confidence below 0.5, or intent HUMAN_AGENT, COMPLAINT or REPORT_FRAUD, then the reply includes an escalation ticket and the conversation is routed to a human queue."
+    },
+    {
+      "id": "REQ-CHAT-04",
+      "category": "Chatbot functionality",
+      "priority": "Must",
+      "title": "No tipping-off",
+      "description": "The assistant never reveals that an AML alert, investigation or SAR exists for the customer.",
+      "acceptance": "Given a customer with an open AML alert, when they ask why a transfer is held, then the reply uses the neutral 'under standard review' wording and contains none of: alert, suspicious, SAR, investigation, money laundering."
+    },
+    {
+      "id": "REQ-CHAT-05",
+      "category": "Chatbot functionality",
+      "priority": "Should",
+      "title": "Greeting and help menu",
+      "description": "The assistant greets the customer and offers the main topics it can help with.",
+      "acceptance": "Given a greeting message, then the reply contains the help menu topics."
+    },
+    {
+      "id": "REQ-NLP-01",
+      "category": "NLP capabilities",
+      "priority": "Must",
+      "title": "Intent recognition",
+      "description": "Classify a free-text message into a supported intent with a confidence score between 0 and 1.",
+      "acceptance": "Each scenario utterance in the test catalogue is classified to its expected intent."
+    },
+    {
+      "id": "REQ-NLP-02",
+      "category": "NLP capabilities",
+      "priority": "Must",
+      "title": "Robust to case, punctuation and spacing",
+      "description": "Classification does not change with letter case, extra spaces or punctuation.",
+      "acceptance": "'WHAT is my   KYC status??' and 'what is my kyc status' give the same intent."
+    },
+    {
+      "id": "REQ-NLP-03",
+      "category": "NLP capabilities",
+      "priority": "Should",
+      "title": "Spanish support",
+      "description": "Core intents are recognised in Spanish as well as English.",
+      "acceptance": "'¿Cuál es el estado de mi verificación?' is classified as KYC_STATUS with language 'es'."
+    },
+    {
+      "id": "REQ-NLP-04",
+      "category": "NLP capabilities",
+      "priority": "Must",
+      "title": "PII masking in transcripts",
+      "description": "Card numbers, IBANs, SSNs and e-mail addresses are masked before a message is logged or sent to an NLP provider.",
+      "acceptance": "Given a message with a 16-digit card number, then the stored transcript shows only the last 4 digits."
+    },
+    {
+      "id": "REQ-NLP-05",
+      "category": "NLP capabilities",
+      "priority": "Should",
+      "title": "Entity extraction",
+      "description": "Extract amounts, currencies and transaction references from messages.",
+      "acceptance": "'Why is my 5,000 USD transfer TX-000123 on hold?' gives amount 5000, currency USD and reference TX-000123."
+    },
+    {
+      "id": "REQ-KYC-01",
+      "category": "KYC",
+      "priority": "Must",
+      "title": "Mandatory customer fields",
+      "description": "A KYC record needs full name, date of birth, nationality, residential address, ID document type, number and expiry date.",
+      "acceptance": "A record missing any mandatory field fails validation with an error naming the field."
+    },
+    {
+      "id": "REQ-KYC-02",
+      "category": "KYC",
+      "priority": "Must",
+      "title": "Age eligibility",
+      "description": "Customers must be 18 or older on the application date.",
+      "acceptance": "Age 17 years 364 days is rejected; exactly 18 is accepted."
+    },
+    {
+      "id": "REQ-KYC-03",
+      "category": "KYC",
+      "priority": "Must",
+      "title": "Document expiry",
+      "description": "Identity documents must not be expired on the application date.",
+      "acceptance": "A document that expired yesterday is rejected; one that expires today is accepted."
+    },
+    {
+      "id": "REQ-KYC-04",
+      "category": "KYC",
+      "priority": "Must",
+      "title": "Sanctions and PEP screening",
+      "description": "Every customer is screened against the sanctions list and the politically exposed persons (PEP) list.",
+      "acceptance": "A sanctions match blocks onboarding (REJECTED); a PEP match requires Enhanced Due Diligence."
+    },
+    {
+      "id": "REQ-KYC-05",
+      "category": "KYC",
+      "priority": "Must",
+      "title": "Customer risk rating",
+      "description": "Each customer gets a LOW, MEDIUM or HIGH risk rating from country risk, PEP status, occupation and expected activity.",
+      "acceptance": "A PEP from a high-risk country is rated HIGH; a salaried resident of a low-risk country with low expected activity is rated LOW."
+    },
+    {
+      "id": "REQ-KYC-06",
+      "category": "KYC",
+      "priority": "Should",
+      "title": "Periodic review dates",
+      "description": "Next review is due in 1 year for HIGH risk, 2 years for MEDIUM and 3 years for LOW.",
+      "acceptance": "A HIGH risk customer verified on 2026-01-15 is due for review on 2027-01-15."
+    },
+    {
+      "id": "REQ-AML-01",
+      "category": "AML",
+      "priority": "Must",
+      "title": "Large cash transaction threshold",
+      "description": "Cash transactions of 10,000 USD or more raise a CTR (currency transaction report) alert.",
+      "acceptance": "9,999.99 raises no alert; 10,000.00 raises LARGE_CASH."
+    },
+    {
+      "id": "REQ-AML-02",
+      "category": "AML",
+      "priority": "Must",
+      "title": "Structuring detection",
+      "description": "Three or more cash deposits between 8,000 and 9,999.99 USD by one customer within 7 days are flagged as structuring.",
+      "acceptance": "Three deposits of 9,500 within 5 days raise STRUCTURING; two do not."
+    },
+    {
+      "id": "REQ-AML-03",
+      "category": "AML",
+      "priority": "Must",
+      "title": "High-risk jurisdiction transfers",
+      "description": "Wire transfers to or from a high-risk jurisdiction raise an alert.",
+      "acceptance": "A wire to a country on the high-risk list raises HIGH_RISK_COUNTRY."
+    },
+    {
+      "id": "REQ-AML-04",
+      "category": "AML",
+      "priority": "Must",
+      "title": "Rapid movement of funds",
+      "description": "Funds received and sent out again within 48 hours for 90% or more of the incoming amount are flagged.",
+      "acceptance": "In 20,000 and out 19,000 within 24 hours raises RAPID_MOVEMENT."
+    },
+    {
+      "id": "REQ-AML-05",
+      "category": "AML",
+      "priority": "Must",
+      "title": "Sanctioned counterparty",
+      "description": "Any transaction with a sanctioned counterparty is blocked.",
+      "acceptance": "A transfer to a sanctioned name raises SANCTIONED_COUNTERPARTY with action BLOCK."
+    },
+    {
+      "id": "REQ-AML-06",
+      "category": "AML",
+      "priority": "Should",
+      "title": "Alert risk score and escalation",
+      "description": "Alerts get a 0-100 risk score; scores of 70 or more are escalated to a compliance analyst for a SAR decision.",
+      "acceptance": "A structuring alert (score 75) is ESCALATED; a single large cash alert (score 40) stays an ALERT; a sanctioned counterparty scores 100."
+    },
+    {
+      "id": "REQ-INT-01",
+      "category": "Integration",
+      "priority": "Must",
+      "title": "Core banking integration",
+      "description": "The platform reads customer and transaction data from the core banking system through a versioned REST adapter.",
+      "acceptance": "The adapter maps the core banking payload to the internal customer model, and returns a clear error when the core system is unavailable."
+    },
+    {
+      "id": "REQ-INT-02",
+      "category": "Integration",
+      "priority": "Must",
+      "title": "CRM ticket creation",
+      "description": "Human hand-offs create a CRM ticket carrying the masked transcript.",
+      "acceptance": "An escalation produces a ticket id and the stored transcript contains no unmasked card number."
+    },
+    {
+      "id": "REQ-INT-03",
+      "category": "Integration",
+      "priority": "Should",
+      "title": "Retries for upstream failures",
+      "description": "Calls to upstream systems retry up to 3 times on temporary failures, then fail gracefully.",
+      "acceptance": "Two failures then a success returns data; four failures return SERVICE_UNAVAILABLE."
+    },
+    {
+      "id": "REQ-SCAL-01",
+      "category": "Scalability",
+      "priority": "Should",
+      "title": "Batch screening",
+      "description": "The AML engine screens a batch of at least 10,000 transactions in one run.",
+      "acceptance": "A synthetic batch of 10,000 transactions is screened without error and every transaction gets a result."
+    },
+    {
+      "id": "REQ-SCAL-02",
+      "category": "Scalability",
+      "priority": "Could",
+      "title": "Stateless conversation handling",
+      "description": "Chatbot replies depend only on the message and the supplied session context, so instances can scale horizontally.",
+      "acceptance": "The same message and context give the same reply on any instance."
+    },
+    {
+      "id": "REQ-PERF-01",
+      "category": "Performance",
+      "priority": "Should",
+      "title": "Chatbot response time",
+      "description": "The assistant's processing time is under 200 ms at the 95th percentile (excluding network).",
+      "acceptance": "p95 over 1,000 classified messages is under 200 ms in the test environment."
+    },
+    {
+      "id": "REQ-PERF-02",
+      "category": "Performance",
+      "priority": "Should",
+      "title": "Screening throughput",
+      "description": "The rule engine screens at least 5,000 transactions per second on a developer laptop.",
+      "acceptance": "10,000 transactions are screened in under 2 seconds."
+    },
+    {
+      "id": "REQ-SEC-01",
+      "category": "Security and compliance",
+      "priority": "Must",
+      "title": "Synthetic data only in test",
+      "description": "Test environments use synthetic data only; no real customer data.",
+      "acceptance": "Every generated record carries isSynthetic=true and uses example.com or example.test e-mail domains."
+    }
   ]
 }
